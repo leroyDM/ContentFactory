@@ -473,9 +473,11 @@ class Installer:
             self.row("Ollama application", "ready", binary)
         self.config["ollama_exe"] = str(binary)
         # Reuse a pre-existing server and its model location. Never kill or reconfigure it.
-        existing_models = Path(os.environ.get('OLLAMA_MODELS') or (Path.home() / '.ollama/models'))
-        model_folder = existing_models if existing_models.is_dir() and (existing_models / 'manifests').is_dir() else self.shared / 'models/Ollama'
-        self.config["ollama_models_dir"] = self.local.get("ollama_models_dir", str(model_folder))
+        model_candidates = self.candidates('ollama_models_dir',
+            Path(os.environ.get('OLLAMA_MODELS') or 'missing-ollama-models'),
+            Path.home() / '.ollama/models', self.shared / 'models/Ollama')
+        model_folder = next((p for p in model_candidates if (p / 'manifests').is_dir()), self.shared / 'models/Ollama')
+        self.config["ollama_models_dir"] = str(model_folder)
         if not self.check and not running:
             env = dict(self.environ, OLLAMA_HOST="127.0.0.1:11434", OLLAMA_MODELS=self.config["ollama_models_dir"])
             log_path = self.root / ".setup/ollama.log"

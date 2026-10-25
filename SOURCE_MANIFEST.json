@@ -1023,8 +1023,8 @@
     },
     {
       "file": "setup/bootstrap.py",
-      "bytes": 33850,
-      "sha256": "a8d08cf6922584ecf80b730aa54de1c6f76e56ec6f9288191a9a4cc88b2c96c0"
+      "bytes": 33903,
+      "sha256": "19a6cb1cb19802501778b3703d2ad3b08a05e75bd007c85631c9d9e3aff1d17c"
     },
     {
       "file": "setup/dependencies.json",
