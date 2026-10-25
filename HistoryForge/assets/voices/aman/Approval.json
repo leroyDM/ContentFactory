@@ -1,0 +1,151 @@
+{
+  "status": "approved_by_user",
+  "voice_approved": true,
+  "approved_at": "2026-09-26T01:49:47.443311+00:00",
+  "speaker": "Aman",
+  "evidence_review": "Data\\MarketNews\\Audio\\VoiceSamples\\hi_aman_4f5dde6d6820\\Review.json",
+  "audio_sha256": {
+    "Hindi_Aman_Voice_Sample.wav": "37135d83aab2e42aa6bcbb2449ca6a3a792dfbeaa7d337f341add353fcdeb3dd",
+    "Hindi_Aman_Voice_Sample.mp3": "1743192e495a57c7e51b31bdd6d84bda8b4e05ded056cd48b2ef282ad7637bc2"
+  },
+  "voice_identity": {
+    "text": "ये जून दो हज़ार छब्बीस की एक पुरानी रिपोर्ट है। इकोनॉमिक टाइम्स के मुताबिक भारतीय सरकारी बॉन्ड में तेज़ी आई। आर बी आई गवर्नर की टिप्पणी और तेल की गिरती कीमतों से बॉन्ड बाज़ार को सहारा मिला।",
+    "description": "Aman is a young adult male speaker with a clear, slightly low-pitched, full and resonant voice. He speaks Hindi confidently with crisp pronunciation and a lively conversational tone at a moderate, steady pace. His sentences flow smoothly with brief, natural pauses. His voice sounds very close up, with very clear audio and excellent recording quality.",
+    "speaker": "Aman",
+    "version": "indic-parler-aman-hindi-v1",
+    "seed": 42,
+    "dtype": "float32",
+    "attention": "eager",
+    "max_new_tokens": 2600,
+    "max_seconds": 600,
+    "model": {
+      "repository": "ai4bharat/indic-parler-tts",
+      "revision": "7b527af5ee8ed1f9a28d80b19703ed9bb8ba10ca",
+      "speaker": "Divya",
+      "license": "Apache-2.0",
+      "assets": [
+        {
+          "file": "README.md",
+          "bytes": 24656,
+          "sha256": "f2fd00a9504703d706757d96d964a3dae5978c132f01a3b1ab5599d18c67b9d0",
+          "official_lfs_sha256": null
+        },
+        {
+          "file": "config.json",
+          "bytes": 7338,
+          "sha256": "14b8b2352e854758fc2c6ad8bf72fb8330a8361cdcf79d7eb52a3f665e904cd2",
+          "official_lfs_sha256": null
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 223,
+          "sha256": "86d035c0fd9589d60fb763aad1feafeee2040fb9cf51515a0144816cec4d029d",
+          "official_lfs_sha256": null
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 3751321772,
+          "sha256": "c68daecb60f80c8f1faf0a6d2e6ddd6de8e224fb19750f3e9a33bca43c552c90",
+          "official_lfs_sha256": "c68daecb60f80c8f1faf0a6d2e6ddd6de8e224fb19750f3e9a33bca43c552c90"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 552,
+          "sha256": "4859e5dbde90e059988a0a2136d8df3f2773d4d2fc4c4543690028f0b2166e7f",
+          "official_lfs_sha256": null
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 10272460,
+          "sha256": "8b5f3a5080f95e5333930b57181cd2a9bf387632bd7b277af5d4fea59acb58de",
+          "official_lfs_sha256": null
+        },
+        {
+          "file": "tokenizer.model",
+          "bytes": 1795391,
+          "sha256": "bc8fa773221597d09cfadb23a2b1bd717488a0481505469ea56d42cb044de9b5",
+          "official_lfs_sha256": "bc8fa773221597d09cfadb23a2b1bd717488a0481505469ea56d42cb044de9b5"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 990,
+          "sha256": "47baa70cba964a32daa581a4af50b4f2c77edaa18bec2257660133ab204ca36f",
+          "official_lfs_sha256": null
+        }
+      ],
+      "status": "download_verified_runtime_and_voice_review_pending"
+    },
+    "description_tokenizer": {
+      "repository": "google/flan-t5-large",
+      "revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+      "assets": [
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 2201,
+          "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f"
+        },
+        {
+          "file": "spiece.model",
+          "bytes": 791656,
+          "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 2424064,
+          "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 2539,
+          "sha256": "5d19985330a9123285cc583fc60616d083aa9df7435812b5d8bb3e749f435d56"
+        }
+      ]
+    },
+    "runtime": {
+      "torch": "2.5.1+cu121",
+      "transformers": "4.46.1",
+      "parler-tts": "0.2.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "speech_conventions": {
+    "RBI": {
+      "spoken_text": "आर बी आई",
+      "display_text": "RBI",
+      "status": "approved_by_user"
+    }
+  },
+  "writing_preferences": {
+    "language": "hi",
+    "register": "Natural contemporary spoken Hindi throughout; professional, clear and conversational financial news.",
+    "vocabulary": "Prefer everyday Hindi phrasing and familiar finance terms; avoid stiff or unnecessarily formal wording. Preserve financial meaning, named entities, attributed claims and uncertainty.",
+    "examples_not_replacement_rules": {
+      "यह": "ये",
+      "प्रकाशित": "छपी",
+      "टिप्पणी": "बयान"
+    },
+    "scope": "Editorial choices across narrator wording; adapt grammar and context. Do not mechanically replace words inside names, quotes or source evidence.",
+    "sentences": "Use short to medium sentences with a natural flow. Keep technical meaning and uncertainty intact.",
+    "punctuation": "Use commas for meaningful clause boundaries, source-attribution lead-ins and genuine lists. Keep a subject with its verb and an acronym with its following noun. Avoid artificial commas between words, repeated ellipses and stop-start phrasing."
+  },
+  "pacing_preferences": {
+    "reference_review": "Data\\MarketNews\\Audio\\VoiceSamples\\hi_aman_4f5dde6d6820\\Review.json",
+    "reference_duration_seconds": 13.177,
+    "delivery": "Consistent moderate, steady pace and natural brief clause pauses matching the approved Aman sample.",
+    "voice_description": "Aman is a young adult male speaker with a clear, slightly low-pitched, full and resonant voice. He speaks Hindi confidently with crisp pronunciation and a lively conversational tone at a moderate, steady pace. His sentences flow smoothly with brief, natural pauses. His voice sounds very close up, with very clear audio and excellent recording quality.",
+    "seed": 42,
+    "dtype": "float32",
+    "attention": "eager",
+    "processing": "Keep the approved synthesis settings; no automatic speed-up, slowing or word stitching. Review complete future narration for pace consistency."
+  },
+  "user_feedback": {
+    "received_at": "2026-09-26T01:49:47.443311+00:00",
+    "text": "This is amazing, lets keep the pace consistent, make use of commas properly and keep modern Hindi all over like ये is just an example i gave",
+    "approval": "Aman corrected sample approved, including RBI pronunciation",
+    "style_scope": "Modern spoken Hindi across all narration, not only one word"
+  },
+  "scope": "Approved narrator, corrected sample, pronunciation convention and style preferences. This is not approval of any full narration, video or publication.",
+  "historyforge_use_authorized": true,
+  "source_project": "G:\\News - Channel",
+  "historyforge_style": "Contemporary Hindi-led historical storytelling with familiar loanwords, consistent approved Aman pace, natural clause commas and source meaning preserved."
+}

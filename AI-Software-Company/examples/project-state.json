@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "revision": 0,
+  "project": {
+    "id": "example",
+    "name": "Example project",
+    "repository_path": "G:\\ContentFactory\\Projects\\ExampleProject",
+    "objective": "Demonstrate a bounded local project",
+    "status": "NEW"
+  },
+  "milestones": [
+    {
+      "id": "M1",
+      "title": "First capability",
+      "objective": "Deliver one tested capability",
+      "acceptance_criteria": ["The capability passes its acceptance check"],
+      "status": "PLANNED"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "milestone_id": "M1",
+      "objective": "Implement one bounded result",
+      "scope": ["One module"],
+      "acceptance_criteria": ["Expected behavior is demonstrated"],
+      "definition_of_done": ["Tests pass", "Documentation is updated"],
+      "dependencies": [],
+      "status": "TODO"
+    }
+  ],
+  "approvals": []
+}

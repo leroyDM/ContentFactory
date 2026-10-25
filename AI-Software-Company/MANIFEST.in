@@ -1,0 +1,7 @@
+include .ai-company.json company.toml .python-version uv.lock AGENTS.md ENGINEER_BOOTSTRAP.md
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include examples *.json *.txt
+recursive-include instructions *.md
+recursive-include instructions/audit *.py *.txt
+prune instructions/evidence

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "research_digest": "72d5255125a6430caba266e16478dcdc11fb4247d061c380c399a8d38cf130b0",
+  "attribution": "Four AI-generated historical illustrations made with the built-in image_gen tool on 2026-09-19. Interpretive composites, not authenticated reconstructions or museum reproductions. Full generation prompts are in assets/deccan-illustrated-v2/prompts.json.",
+  "scenes": [
+    {
+      "id": "geography",
+      "image": "assets/deccan-illustrated-v2/plateau.png",
+      "sha256": "305e2bdc343e2b1ad714c1b5f985e0f325247df3516761005f850d91473047cf",
+      "animation": "landscape"
+    },
+    {
+      "id": "courts",
+      "image": "assets/deccan-illustrated-v2/courts.png",
+      "sha256": "4baaf08a1ed75568cb5516c29530f8ed0a52adc91d564f6d6c7ef6fa9a60e233",
+      "animation": "locations"
+    },
+    {
+      "id": "connections",
+      "image": "assets/deccan-illustrated-v2/connections.png",
+      "sha256": "acc32a40ea71879f133022ed1cb2553e3b1226d8919d57dd2c160ad50dbae510",
+      "animation": "connections"
+    },
+    {
+      "id": "arts",
+      "image": "assets/deccan-illustrated-v2/workshop.png",
+      "sha256": "5d2f9b3741c1da0301fe5ad9228c0bf0db55066fc534ade570a29f559ef59e33",
+      "animation": "crafts"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tools/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+Output/
+.ai-company-project.json
+.runtime.json
+.setup/
+config/voice.json

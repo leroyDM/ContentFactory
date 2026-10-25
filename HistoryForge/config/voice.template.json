@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "speaker": "Aman",
+  "python": "",
+  "model_dir": "",
+  "approval": "assets/voices/aman/Approval.json",
+  "speed": 1.0,
+  "pause_style": "standard",
+  "model_repository": "ai4bharat/indic-parler-tts",
+  "model_revision": "7b527af5ee8ed1f9a28d80b19703ed9bb8ba10ca",
+  "runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.46.1",
+    "parler-tts": "0.2.2",
+    "numpy": "1.26.4"
+  },
+  "note": "Run the workspace Setup.ps1. Machine paths are stored in the ignored .runtime.json file."
+}

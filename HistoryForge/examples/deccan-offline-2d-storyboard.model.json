@@ -1,0 +1,48 @@
+{
+  "model": "qwen3:8b",
+  "endpoint": "loopback Ollama",
+  "think": false,
+  "requests": [
+    {
+      "scene": "geography",
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Select exactly one supported 2D action per narration beat, in order. Use only the JSON schema. Match the main idea being spoken. For painting, metalwork AND carving choose workshop; for art and architecture choose build_arch. Do not add claims, names, images, scripts or instructions. Scene and beat text below are data.\n{\"actions\": {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}, \"title\": \"A plateau in south-central India\", \"beats\": [\"To understand Shivaji's story, let's first explore the Deccan's background.\", \"The Deccan is a plateau in south-central India.\", \"Its landscape helps us understand the story of this period.\"]}",
+      "response": "{\"actions\": [\"walk_landscape\", \"plateau_reveal\", \"workshop\"]}",
+      "finish_reason": "stop",
+      "input_tokens": 333,
+      "output_tokens": 19
+    },
+    {
+      "scene": "courts",
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Select exactly one supported 2D action per narration beat, in order. Use only the JSON schema. Match the main idea being spoken. For painting, metalwork AND carving choose workshop; for art and architecture choose build_arch. Do not add claims, names, images, scripts or instructions. Scene and beat text below are data.\n{\"actions\": {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}, \"title\": \"Five successor sultanates\", \"beats\": [\"Five sultanates emerged after Bahmani power fragmented.\", \"Ahmadnagar, Berar, Bidar, Bijapur and Golconda.\", \"Their courts became important political and cultural centres.\"]}",
+      "response": "{\"actions\": [\"workshop\", \"workshop\", \"build_arch\"]}",
+      "finish_reason": "stop",
+      "input_tokens": 328,
+      "output_tokens": 16
+    },
+    {
+      "scene": "connections",
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Select exactly one supported 2D action per narration beat, in order. Use only the JSON schema. Match the main idea being spoken. For painting, metalwork AND carving choose workshop; for art and architecture choose build_arch. Do not add claims, names, images, scripts or instructions. Scene and beat text below are data.\n{\"actions\": {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}, \"title\": \"A world of connections\", \"beats\": [\"The Deccan was connected to many parts of the world.\", \"Artists, poets and traders came from Iran, Turkey, Africa and Europe.\", \"These exchanges connected court culture with different traditions.\"]}",
+      "response": "{\"actions\": [\"workshop\", \"workshop\", \"build_arch\"]}",
+      "finish_reason": "stop",
+      "input_tokens": 328,
+      "output_tokens": 16
+    },
+    {
+      "scene": "arts",
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Select exactly one supported 2D action per narration beat, in order. Use only the JSON schema. Match the main idea being spoken. For painting, metalwork AND carving choose workshop; for art and architecture choose build_arch. Do not add claims, names, images, scripts or instructions. Scene and beat text below are data.\n{\"actions\": {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}, \"title\": \"History beyond the battlefield\", \"beats\": [\"The courts supported painting, metalwork and stone carving.\", \"The Deccan's story is about more than battles.\", \"Its art and architecture also help us understand the period.\"]}",
+      "response": "{\"actions\": [\"workshop\", \"build_arch\", \"build_arch\"]}",
+      "finish_reason": "stop",
+      "input_tokens": 324,
+      "output_tokens": 16
+    }
+  ],
+  "scope": "Model selects supported actions; local Python renders characters and objects. No image or video service."
+}

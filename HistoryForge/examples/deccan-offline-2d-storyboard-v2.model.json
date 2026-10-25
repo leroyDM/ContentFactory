@@ -1,0 +1,140 @@
+{
+  "model": "qwen3:8b",
+  "endpoint": "loopback Ollama",
+  "think": false,
+  "requests": [
+    {
+      "scene": "geography",
+      "beat": 1,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A plateau in south-central India\nNARRATION: To understand Shivaji's story, let's first explore the Deccan's background.",
+      "response": "{\"action\": \"plateau_reveal\"}",
+      "finish_reason": "stop",
+      "input_tokens": 271,
+      "output_tokens": 10
+    },
+    {
+      "scene": "geography",
+      "beat": 2,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A plateau in south-central India\nNARRATION: The Deccan is a plateau in south-central India.",
+      "response": "{\"action\": \"plateau_reveal\"}",
+      "finish_reason": "stop",
+      "input_tokens": 265,
+      "output_tokens": 10
+    },
+    {
+      "scene": "geography",
+      "beat": 3,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A plateau in south-central India\nNARRATION: Its landscape helps us understand the story of this period.",
+      "response": "{\"action\": \"plateau_reveal\"}",
+      "finish_reason": "stop",
+      "input_tokens": 264,
+      "output_tokens": 10
+    },
+    {
+      "scene": "courts",
+      "beat": 1,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: Five successor sultanates\nNARRATION: Five sultanates emerged after Bahmani power fragmented.",
+      "response": "{\"action\": \"five_courts\"}",
+      "finish_reason": "stop",
+      "input_tokens": 263,
+      "output_tokens": 10
+    },
+    {
+      "scene": "courts",
+      "beat": 2,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: Five successor sultanates\nNARRATION: Ahmadnagar, Berar, Bidar, Bijapur and Golconda.",
+      "response": "{\"action\": \"five_courts\"}",
+      "finish_reason": "stop",
+      "input_tokens": 268,
+      "output_tokens": 10
+    },
+    {
+      "scene": "courts",
+      "beat": 3,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: Five successor sultanates\nNARRATION: Their courts became important political and cultural centres.",
+      "response": "{\"action\": \"five_courts\"}",
+      "finish_reason": "stop",
+      "input_tokens": 261,
+      "output_tokens": 10
+    },
+    {
+      "scene": "connections",
+      "beat": 1,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A world of connections\nNARRATION: The Deccan was connected to many parts of the world.",
+      "response": "{\"action\": \"travel_exchange\"}",
+      "finish_reason": "stop",
+      "input_tokens": 264,
+      "output_tokens": 8
+    },
+    {
+      "scene": "connections",
+      "beat": 2,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A world of connections\nNARRATION: Artists, poets and traders came from Iran, Turkey, Africa and Europe.",
+      "response": "{\"action\": \"travel_exchange\"}",
+      "finish_reason": "stop",
+      "input_tokens": 266,
+      "output_tokens": 8
+    },
+    {
+      "scene": "connections",
+      "beat": 3,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: A world of connections\nNARRATION: These exchanges connected court culture with different traditions.",
+      "response": "{\"action\": \"travel_exchange\"}",
+      "finish_reason": "stop",
+      "input_tokens": 260,
+      "output_tokens": 8
+    },
+    {
+      "scene": "arts",
+      "beat": 1,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: History beyond the battlefield\nNARRATION: The courts supported painting, metalwork and stone carving.",
+      "response": "{\"action\": \"workshop\"}",
+      "finish_reason": "stop",
+      "input_tokens": 262,
+      "output_tokens": 8
+    },
+    {
+      "scene": "arts",
+      "beat": 2,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: History beyond the battlefield\nNARRATION: The Deccan's story is about more than battles.",
+      "response": "{\"action\": \"five_courts\"}",
+      "finish_reason": "stop",
+      "input_tokens": 263,
+      "output_tokens": 10
+    },
+    {
+      "scene": "arts",
+      "beat": 3,
+      "model": "qwen3:8b",
+      "provider": "ollama",
+      "prompt": "Choose the one animation action that most directly illustrates the NARRATION below. Use the scene context to resolve vague wording. Reply with the JSON action field only.\nAVAILABLE ACTIONS: {\"walk_landscape\": \"A traveller walks with articulated arms and legs across a plateau; clouds and river move.\", \"plateau_reveal\": \"A traveller points while the plateau cross-section rises to explain elevated land.\", \"five_courts\": \"Five stylised palace gates rise in sequence; flags wave and courtiers walk.\", \"court_life\": \"Courtiers walk and exchange a manuscript in a stylised palace courtyard.\", \"travel_exchange\": \"Travellers walk carrying manuscripts and textiles toward a courtyard.\", \"exchange_goods\": \"Two figures extend their arms to pass a manuscript between them.\", \"workshop\": \"A painter moves a brush and leaves visible paint; a smith strikes metal; a carver chips stone.\", \"paint_art\": \"A painter moves a brush across a canvas and leaves coloured strokes.\", \"build_arch\": \"A mason lifts stones as a stylised architectural arch assembles block by block.\"}\nSCENE CONTEXT: History beyond the battlefield\nNARRATION: Its art and architecture also help us understand the period.",
+      "response": "{\"action\": \"workshop\"}",
+      "finish_reason": "stop",
+      "input_tokens": 262,
+      "output_tokens": 8
+    }
+  ],
+  "scope": "Model selects supported actions; local Python renders characters and objects. No image or video service."
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "research_digest": "edb151c1dc0b34851e5e949d9679662f9295eff2bdfa9c7c1a20d29d86791ffe",
+  "attribution": "Original procedural HistoryForge 2D artwork and articulated animation. Illustrative scenes, not exact historical reconstructions.",
+  "scenes": [
+    {
+      "id": "geography",
+      "actions": [
+        "walk_landscape",
+        "plateau_reveal",
+        "walk_landscape"
+      ]
+    },
+    {
+      "id": "courts",
+      "actions": [
+        "five_courts",
+        "five_courts",
+        "court_life"
+      ]
+    },
+    {
+      "id": "connections",
+      "actions": [
+        "travel_exchange",
+        "travel_exchange",
+        "exchange_goods"
+      ]
+    },
+    {
+      "id": "arts",
+      "actions": [
+        "workshop",
+        "paint_art",
+        "build_arch"
+      ]
+    }
+  ]
+}

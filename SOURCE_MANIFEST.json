@@ -1,0 +1,1116 @@
+{
+  "project": "contentfactory",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 266,
+      "sha256": "1fdf135a1a30b96522089817f33d1fa166d6bd675d970147b1b753f0aea9b8d4"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 527,
+      "sha256": "492155abeaeed68d6521d9ccf4ccd263662ea9f13b92ea78a1f6c32d7222023a"
+    },
+    {
+      "file": "AI-Software-Company/.ai-company.json",
+      "bytes": 65,
+      "sha256": "69db650cbafc830121314277c4a515e3e5a92d8e3edee37447d5389fe6ab9b46"
+    },
+    {
+      "file": "AI-Software-Company/.gitattributes",
+      "bytes": 49,
+      "sha256": "b8480e5c7205540eed8abc8c22581ca551b7fa2ee666565b95b01cbd1e02e759"
+    },
+    {
+      "file": "AI-Software-Company/.gitignore",
+      "bytes": 133,
+      "sha256": "2937b01fee8883854d67f98784158d764e033e97c32d9a5b8e9ec3ae2d223309"
+    },
+    {
+      "file": "AI-Software-Company/.python-version",
+      "bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    {
+      "file": "AI-Software-Company/AGENTS.md",
+      "bytes": 645,
+      "sha256": "bc6c215541052d89e0f7bb676c21d156a90247dc12b3f60c1ac58b95cab1fb09"
+    },
+    {
+      "file": "AI-Software-Company/company.toml",
+      "bytes": 238,
+      "sha256": "16a50a3c03106022b688bd2bd8fa962309e492fb0bbbaeaad992badce6d3de5b"
+    },
+    {
+      "file": "AI-Software-Company/ENGINEER_BOOTSTRAP.md",
+      "bytes": 241,
+      "sha256": "35f1738134f8ba59afa236da4a5ec162224bbebbd596d54bdfc3efc2249bc9d4"
+    },
+    {
+      "file": "AI-Software-Company/examples/commands.json",
+      "bytes": 184,
+      "sha256": "216c61c35ed4e54fae6e668fc3f31efd62a600ec3c58cfbbc99259e1365a69d9"
+    },
+    {
+      "file": "AI-Software-Company/examples/project-state.json",
+      "bytes": 871,
+      "sha256": "1706074977008b2fc763c9a8064fc96f3f6563f35f1263831ef7e563aed9261f"
+    },
+    {
+      "file": "AI-Software-Company/examples/provider-prompt.txt",
+      "bytes": 93,
+      "sha256": "17f84f909eee55fcb1637cd5139c2bfb3fdbc361999ccb105b6623ecca3872fd"
+    },
+    {
+      "file": "AI-Software-Company/instructions/AGENT_SPECIFICATIONS.md",
+      "bytes": 842,
+      "sha256": "7e794e27107781eb6e8acd126bffa558f3b6bfba8a805272296220c384bb3d76"
+    },
+    {
+      "file": "AI-Software-Company/instructions/AI_RULES.md",
+      "bytes": 770,
+      "sha256": "d4f52d351c52181d1adb3c27fa7810cf072527e377268ac0eef51db49b62f2ba"
+    },
+    {
+      "file": "AI-Software-Company/instructions/APPROVALS.md",
+      "bytes": 7990,
+      "sha256": "c47642ef067ea2dd59aba85bee7ff0d59d478ab80a542438920904db1a97bec9"
+    },
+    {
+      "file": "AI-Software-Company/instructions/ARCHITECTURE.md",
+      "bytes": 4373,
+      "sha256": "09334f90171c303b9c8dbc230a9b1523e387c4476aac6d785a8e9902e895ff3a"
+    },
+    {
+      "file": "AI-Software-Company/instructions/audit/baseline_audit.py",
+      "bytes": 6068,
+      "sha256": "49515835b108f0d71b4a0db3c500dc66ba80054b257001ad300f1d83af508502"
+    },
+    {
+      "file": "AI-Software-Company/instructions/audit/baseline_output.txt",
+      "bytes": 1300,
+      "sha256": "5694ed4a4cb974cf0d3ce8ab0f97238977ffa692d753d6e5baa8349f2d948447"
+    },
+    {
+      "file": "AI-Software-Company/instructions/AUDIT_REPORT.md",
+      "bytes": 10258,
+      "sha256": "a39ca2c88699c53b723dcac6d5fb99ce1f4e9efa4b1fbdc62d7c0d541d1a6d5b"
+    },
+    {
+      "file": "AI-Software-Company/instructions/CHANGELOG.md",
+      "bytes": 11128,
+      "sha256": "2ead19921f1ae86fa5e8d4153d9b614359f763b20c302ee326280210ff6e473b"
+    },
+    {
+      "file": "AI-Software-Company/instructions/CODING_STANDARDS.md",
+      "bytes": 749,
+      "sha256": "f0d8bf5a94f70b11bc9ef03f633c505d56f91706a9b4f843fa3745d7761263a7"
+    },
+    {
+      "file": "AI-Software-Company/instructions/COMPANY_MANUAL.md",
+      "bytes": 2794,
+      "sha256": "de97aa16837b69b3d879af27455f6e3c2b4797f855622d7f895b501954e8ffe0"
+    },
+    {
+      "file": "AI-Software-Company/instructions/DECISIONS.md",
+      "bytes": 15278,
+      "sha256": "af49e83ba89e7f507d6296591eac1f7b54dcc82e82e65692ad01489d08660d6b"
+    },
+    {
+      "file": "AI-Software-Company/instructions/ENGINEER_BOOTSTRAP.md",
+      "bytes": 1081,
+      "sha256": "cfa1c5a42ef4d0ceec0edf8c03d63505a43988e7ff12233d6ae02bc9224d346c"
+    },
+    {
+      "file": "AI-Software-Company/instructions/EPIC_0_CHECKPOINT.md",
+      "bytes": 4666,
+      "sha256": "5a9967314d4723816326604e456dd915bb108941911e3b51272b15621c881db5"
+    },
+    {
+      "file": "AI-Software-Company/instructions/EPIC_1_CHECKPOINT.md",
+      "bytes": 4719,
+      "sha256": "238c79fe9704d54203a049a8fb56bb4ab9933e7371c076e23d9bfeb3fd875755"
+    },
+    {
+      "file": "AI-Software-Company/instructions/EPIC_2_CHECKPOINT.md",
+      "bytes": 4536,
+      "sha256": "4d268b7dedd29078899a7c445694ec38be53f6da236d7f271dd163a09cf35a17"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROJECT_BRAIN.md",
+      "bytes": 13143,
+      "sha256": "c4d4bfbbf2334d87b12744c725768d11e1d2ee933119ee0d9c98f4be13cbe5ec"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROJECT_CONTEXT.md",
+      "bytes": 4771,
+      "sha256": "13dbf65f4b8ca6dbb8ed6724e6253ce95586dd3638c604df90b042a304bfe70d"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROJECT_HEALTH.md",
+      "bytes": 9394,
+      "sha256": "28fe683b83b931853579744e31a5c680d0b17e3326eaece4bfd81f1cec9bc8be"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROJECT_STATE.md",
+      "bytes": 5305,
+      "sha256": "cb32d64140fa87c8cc1a38b06abd0de6fcb92a501e6db3458b6b581e5460f1fa"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROJECT_TEMPLATE.md",
+      "bytes": 394,
+      "sha256": "6abd3b8c74ea40f3b507286dce683f4197cf574837b714643565ac2fffa43aa7"
+    },
+    {
+      "file": "AI-Software-Company/instructions/PROVIDER_LAYER.md",
+      "bytes": 7517,
+      "sha256": "7cd1ea1669043a95ee6de735e04dcb46c835818b8bef4a4e6a9835d4ef082b71"
+    },
+    {
+      "file": "AI-Software-Company/instructions/README.md",
+      "bytes": 894,
+      "sha256": "c6cd02a708c833da738c05392c104609c238ef8b677cd635862876aaa45d3b87"
+    },
+    {
+      "file": "AI-Software-Company/instructions/REVIEW_CHECKLIST.md",
+      "bytes": 2073,
+      "sha256": "ef6daf083fd7584f8e18776ee51d43043a0248da71278e5ccad9ed82d6f6c8b1"
+    },
+    {
+      "file": "AI-Software-Company/instructions/ROADMAP.md",
+      "bytes": 6718,
+      "sha256": "571ceda2a6b1ac17c547dcd3e01662e608ba3234394a824f0ce3180159120001"
+    },
+    {
+      "file": "AI-Software-Company/instructions/TASK_BOARD.md",
+      "bytes": 16857,
+      "sha256": "e727603e643a797a6008b63f3a0b5bdb4d1d062cca0ea941ff648344e666d01f"
+    },
+    {
+      "file": "AI-Software-Company/instructions/TESTING_STANDARD.md",
+      "bytes": 2098,
+      "sha256": "2fc0e053923caf5b928de3f7e34ba6601bd227ab935d3053dd2e7c861f0f62d4"
+    },
+    {
+      "file": "AI-Software-Company/instructions/V1_CHECKPOINT.md",
+      "bytes": 4213,
+      "sha256": "05075cc2810e1e58111d495518d314c57bd9899d0a08bc2400e1fce8d68314c5"
+    },
+    {
+      "file": "AI-Software-Company/instructions/V1_RUNTIME.md",
+      "bytes": 7070,
+      "sha256": "0b7da41017d9968ca513f4831a787cb9d9ccd0317d4904b728280b7ba99aad6a"
+    },
+    {
+      "file": "AI-Software-Company/MANIFEST.in",
+      "bytes": 306,
+      "sha256": "41656360b9724242e7efde90ccd0499601de20a02854d39ab223aba3c46c8033"
+    },
+    {
+      "file": "AI-Software-Company/pyproject.toml",
+      "bytes": 742,
+      "sha256": "7933e898fefe90341dd1956dca42b6a6b1b1754022adb3ad16f235c1975e1d62"
+    },
+    {
+      "file": "AI-Software-Company/README.md",
+      "bytes": 7140,
+      "sha256": "5d2ade93a8a8acc45ecb9034b9e0bafc2bacee8b214bd8d2ac55a92f7d38c380"
+    },
+    {
+      "file": "AI-Software-Company/scripts/historyforge_acceptance.py",
+      "bytes": 3881,
+      "sha256": "0b631a0675377b25c2c23a0d3271374094d7b0296ef9aebb6199dbcf2bd06326"
+    },
+    {
+      "file": "AI-Software-Company/scripts/installed_runtime_acceptance.py",
+      "bytes": 3285,
+      "sha256": "15b543516adb5f2806c7bca1c7589fc540646d2caa4123c5a0b242e804db990c"
+    },
+    {
+      "file": "AI-Software-Company/scripts/verify.py",
+      "bytes": 12165,
+      "sha256": "8666405713d7f86a09088e37c09a7a9a87cdd33537b6588f90d6d3ec0c411412"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/__init__.py",
+      "bytes": 107,
+      "sha256": "d0e812f828e6d5983265190089af00153a15a44b2e794a94e5e530c12f6e7b6b"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/__main__.py",
+      "bytes": 79,
+      "sha256": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/cli.py",
+      "bytes": 2427,
+      "sha256": "79875bf8708d374bf0da0ed09537ad05a4ce6734cc0495580ed11806d3619a4c"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/config.py",
+      "bytes": 2588,
+      "sha256": "b0812e31d14b888d9ba21c48330341386d0b6a33ac9d555e48a3f5a7ee431b18"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/errors.py",
+      "bytes": 946,
+      "sha256": "ca823d46b38bc562b6436ec8e0285745ef9ac353dfdc6581dbe286438450ea50"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/execution/__init__.py",
+      "bytes": 71,
+      "sha256": "3dc170ed316b1f531cd90b86969575905a7fd6a9c7dfa33fe50bb57ac702f1c3"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/execution/files.py",
+      "bytes": 8502,
+      "sha256": "5bd9ae38305ee0adb84b8ac14ab0f3332143ebe9db7bcf5c2c155f18e9e4aa00"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/execution/local.py",
+      "bytes": 5757,
+      "sha256": "7bc10d18b3729b0362000e0e3cb2ac34b77906995b17c15bb1a164dcf3f32af4"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/execution/windows_job.py",
+      "bytes": 2255,
+      "sha256": "2cb189b309fb065e1566fe6cfc880fd7a615b75a4b4e1067da3126e835aa40f9"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/health.py",
+      "bytes": 1882,
+      "sha256": "61ab77402a2076c52a396683987d0b682909f7d1d12043414a4d402fd46f2e17"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/logging.py",
+      "bytes": 1629,
+      "sha256": "9d43551f6f8ab8711b8f05b3144793f11defef5cca401e507e4d9a205b8b3e5d"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/__init__.py",
+      "bytes": 368,
+      "sha256": "adf59040c59314f5772a91ded5e80ef280812f7d9990573a49169a729e95e645"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/base.py",
+      "bytes": 3273,
+      "sha256": "fd256a6eef0ef7ee29ef418becb303a4b47ae18f7c4c0233a5e38b9f56c7ad55"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/cli.py",
+      "bytes": 2712,
+      "sha256": "451a034f825a34ce31228ed789036447d94ecefcde54081dfdfcdd43bb97e82c"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/errors.py",
+      "bytes": 1868,
+      "sha256": "436c459fafdafe54e6d5d95c8537fb937af2ca9f7eb170732f15efff894b2705"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/ollama.py",
+      "bytes": 7221,
+      "sha256": "03123c1ffcb31c2ea498e935f958f5e782e5dd866cac8d55da3e0aa57f6af438"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/providers/settings.py",
+      "bytes": 2697,
+      "sha256": "58362ca41404f996ed058a743c0f7b39a16309edf43548142ef78dd87b90c833"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/__init__.py",
+      "bytes": 75,
+      "sha256": "94e4febd7e599d7734258f8d7a37f503154283b3c87543b7d35c4cfaf98e8ee2"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/agents.py",
+      "bytes": 9010,
+      "sha256": "65b1de833b78770e79b3c7d4c1c75b6163c9b048f7165b311b09d5305a65ec53"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/cli.py",
+      "bytes": 5300,
+      "sha256": "46d2af4c92501760dec9f3266e1522a1853989829d1f13908ce84f2ff3880e89"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/lock.py",
+      "bytes": 1200,
+      "sha256": "7ae2147ac0b8d4881b28af4aa37842a5ba7893ac8fd086dc8a4276125283104c"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/orchestrator.py",
+      "bytes": 16620,
+      "sha256": "3469dd80b205cc23327b917eb49312c15393ebe43c5a1c5059fa63cc6314f0af"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/plan.py",
+      "bytes": 4846,
+      "sha256": "091ac48888d659cc36c62860bae9561725a0ba9c6bd643f53108ef811fd7f356"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/runtime/projects.py",
+      "bytes": 8292,
+      "sha256": "57dd9a0db99224168fb904bdb7e2a242eb81c31888973a55127c12afdec1295e"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/state/__init__.py",
+      "bytes": 74,
+      "sha256": "59c77e2db1245cdca92f93040c3bcd99caa59e596d861b400ac992745f1ca48b"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/state/cli.py",
+      "bytes": 3464,
+      "sha256": "b6f06200827394934321976df865e660c5d6d702d5a183ebf0f7982769862913"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/state/models.py",
+      "bytes": 12342,
+      "sha256": "c573f4a0fd1d210510768d0e95ef121e095ab2bd013e01aca95ecd070126055d"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/state/repository.py",
+      "bytes": 7892,
+      "sha256": "9146233c24aa0caf6095a0148b8f0f19d95403e182a800391869a6d4f2f51da6"
+    },
+    {
+      "file": "AI-Software-Company/src/ai_software_company/workspace.py",
+      "bytes": 5239,
+      "sha256": "12960e4c59413d2446c059748ec4e0727824b794bcfc39e59df1f08a55effe16"
+    },
+    {
+      "file": "AI-Software-Company/tests/conftest.py",
+      "bytes": 1660,
+      "sha256": "df6c4955d6ab0f869694e883fa757fa4d027f41a7265eb83460f666ee5483451"
+    },
+    {
+      "file": "AI-Software-Company/tests/provider_stub.py",
+      "bytes": 1908,
+      "sha256": "597c3ef402a54dd362da5812fd0a0f686bd2397afba5cbd69c2b038f6a1d532c"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_config_logging.py",
+      "bytes": 3520,
+      "sha256": "70933b0e612a72c97e59dd365baf68c11ec0d33a6d5baac5852ac29f520a6533"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_execution.py",
+      "bytes": 6134,
+      "sha256": "3e485d689dd892aa6a9f33a6b057ea7fc08319c3e744c2f7bf1274a122fc1dbc"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_health_cli.py",
+      "bytes": 4469,
+      "sha256": "80bcd06c2d4d1c426465ceb9d42552df580da52af4969199b24c2c5642a06a7d"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_ollama_provider.py",
+      "bytes": 9660,
+      "sha256": "7d068ee76f7418cf98be10659c6a5c159959453d1bb5fd31e54c257fe2d76c16"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_provider_cli.py",
+      "bytes": 4224,
+      "sha256": "a39e262d3618408d874dae003082afd4d344ed5b6764b8c0d113c22b80d8cd73"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_provider_contract.py",
+      "bytes": 5359,
+      "sha256": "d3addb405b071223ccaf0473ef9ae00d5c073ac3d8ce128d007450e5ba312f85"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_provider_live.py",
+      "bytes": 617,
+      "sha256": "e71019b071c4b5f8aeae5e3f2ff8d89de6de237492042caebdf32caeec9c5065"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_runtime.py",
+      "bytes": 14922,
+      "sha256": "50d06f731fe276352bb6185f8a048b19a3b94e076692fd714b5d32c9e671213b"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_state_cli.py",
+      "bytes": 4647,
+      "sha256": "08a68f5cd761d5296c75d43b079bd78f7537d4462aaabf7a33bad41504307d38"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_state_models.py",
+      "bytes": 5801,
+      "sha256": "d8b5b57d9d5bd03e677cba9ec0e845511635b3f3057ec1d188bb0a9123fe64f2"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_state_repository.py",
+      "bytes": 8174,
+      "sha256": "9bd4a51aad8a2df9aab30d95e77bc71f6c9be9b7b42bc0cd92663fde1400dd43"
+    },
+    {
+      "file": "AI-Software-Company/tests/test_workspace.py",
+      "bytes": 5719,
+      "sha256": "80dd042d2581cfe548d08d9d851d1edb884672d0ba05a09749476d8dfa87e98f"
+    },
+    {
+      "file": "AI-Software-Company/uv.lock",
+      "bytes": 6272,
+      "sha256": "4873a89c7bef31cab2ca38c374a2b0c0fde551750572f5803fc128e0fca3329d"
+    },
+    {
+      "file": "Check-System.ps1",
+      "bytes": 983,
+      "sha256": "be64967b4eb78b6988c13c836c23e4d206e0f9c0ba71d9d04324bd176c765dab"
+    },
+    {
+      "file": "CLEANUP_REPORT.md",
+      "bytes": 6812,
+      "sha256": "d2408310b153b562f1c8f31ad04716adf1b1c6092cf24ff76c95ada1e8b6c0c5"
+    },
+    {
+      "file": "DEPENDENCIES.md",
+      "bytes": 2750,
+      "sha256": "8f3f27c28e63d13eebb3632a4bccccb0eb89b8ffe60064e3d0f8c7b3510644f4"
+    },
+    {
+      "file": "Export-GitHub.ps1",
+      "bytes": 893,
+      "sha256": "82017c4b437500d9946fc9fd0d623c20dc23ad530bb185f25346c9ce4b116257"
+    },
+    {
+      "file": "HistoryForge/.gitignore",
+      "bytes": 163,
+      "sha256": "cd66a2fde607d1047129e68430d324475a62703b826605660b99de8b4a6a6af5"
+    },
+    {
+      "file": "HistoryForge/AGENTS.md",
+      "bytes": 3487,
+      "sha256": "391fc869833d319886d5141e666268846b5187231324c3db28e0b890e632e55a"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/connections.png",
+      "bytes": 3030914,
+      "sha256": "acc32a40ea71879f133022ed1cb2553e3b1226d8919d57dd2c160ad50dbae510"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/courts.png",
+      "bytes": 2960174,
+      "sha256": "4baaf08a1ed75568cb5516c29530f8ed0a52adc91d564f6d6c7ef6fa9a60e233"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/manifest-modern-hindi-v3.json",
+      "bytes": 1274,
+      "sha256": "fc6006ff3b5e1325cafe475266bec4b8ef6d58707483e34a2ae4a9e5cf203144"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/manifest-motion-comic-v5.json",
+      "bytes": 1274,
+      "sha256": "5588ec13379cc9ca6ba18c2bcfb524d06a844d80840a1a42860557feaca2280d"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/manifest.json",
+      "bytes": 1274,
+      "sha256": "b0e58f870f85dacfe6b5fa754b69b67c500b28dcfde3f7e4d19c9b55b67d4631"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/plateau.png",
+      "bytes": 3288793,
+      "sha256": "305e2bdc343e2b1ad714c1b5f985e0f325247df3516761005f850d91473047cf"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/prompts.json",
+      "bytes": 4681,
+      "sha256": "709b8a340192bb47094a3c6cd35e99730a86eaddbb5ddc3bc3433e39b141f1f6"
+    },
+    {
+      "file": "HistoryForge/assets/deccan-illustrated-v2/workshop.png",
+      "bytes": 2853586,
+      "sha256": "5d2f9b3741c1da0301fe5ad9228c0bf0db55066fc534ade570a29f559ef59e33"
+    },
+    {
+      "file": "HistoryForge/assets/voices/aman/Approval.json",
+      "bytes": 7796,
+      "sha256": "9b6cae7e9b91d0aa2ca02b580dcd744a755bd058657e16964da9c5a95281b14f"
+    },
+    {
+      "file": "HistoryForge/assets/voices/aman/Hindi_Aman_Voice_Sample.mp3",
+      "bytes": 211949,
+      "sha256": "1743192e495a57c7e51b31bdd6d84bda8b4e05ded056cd48b2ef282ad7637bc2"
+    },
+    {
+      "file": "HistoryForge/assets/voices/aman/Hindi_Aman_Voice_Sample.wav",
+      "bytes": 1162284,
+      "sha256": "37135d83aab2e42aa6bcbb2449ca6a3a792dfbeaa7d337f341add353fcdeb3dd"
+    },
+    {
+      "file": "HistoryForge/config/local-runtime.json",
+      "bytes": 542,
+      "sha256": "32afc1def05082b33794df1ebd79db5203b6444e28d071230ec11531c5660a1c"
+    },
+    {
+      "file": "HistoryForge/config/voice.template.json",
+      "bytes": 515,
+      "sha256": "81872f031d2e2cee7b22d77d89f19fc99679377ce0c14a932dd309a4783bd0ce"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-draft.json",
+      "bytes": 5237,
+      "sha256": "2b01fc49b7847299d9d5e04a9a1b4436f2d7d63b1db3b7059024f1ac86eb65e5"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-hinglish-editorial.json",
+      "bytes": 7830,
+      "sha256": "8d91e924547ebb3a30965c8fe1eb369b6b39e00936f7375194f7dc5eeb160fb0"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-hinglish-reviewed.json",
+      "bytes": 9357,
+      "sha256": "d885512cc8ecac3eeada793e42b19520d74daf818cd5b8398b2ad007fc1bc1e5"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-modern-hindi-editorial.json",
+      "bytes": 3972,
+      "sha256": "60bfb9f436ff6fd106671fe6e582561b6e1b4c148d3a255c5741b4eb3e3a471a"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-modern-hindi-reviewed.json",
+      "bytes": 10602,
+      "sha256": "4a8999ab0fdf858a2e2c01b4bafecf526d88760b2fad120d5eadd06cbfff02af"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-editorial.json",
+      "bytes": 935,
+      "sha256": "aeca24c5cec15b550ac1301aaf3099e7d06d1a155f6146f0190eeb0a05db9412"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-reviewed.json",
+      "bytes": 10770,
+      "sha256": "46978f31a654c05dd9d6b7c33fd0c2b5f1735398061d1a2d18e6268c5ebd9aef"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-storyboard-reviewed.json",
+      "bytes": 852,
+      "sha256": "fb43dbd2a621649de7c847e27679a6970c34eff55327b93104492d32540082ef"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-storyboard-v2.json",
+      "bytes": 854,
+      "sha256": "37d1b2b17dfef338be76d0f89a5a755a1b694adfadbb7714bb6ea4b315745caa"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-storyboard-v2.model.json",
+      "bytes": 18097,
+      "sha256": "3401f37102b4875272f5781e873f26d62a7c9043e08b204773d7d9d9ceba4415"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-storyboard.json",
+      "bytes": 823,
+      "sha256": "4b279e505cedb6a5cf9e64d17ac75868fa9184d691599d5b2a518c2530f9a965"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-offline-2d-storyboard.model.json",
+      "bytes": 7357,
+      "sha256": "d344d6bdfe7559983941faa8673da2ae8cc2b4b52f557fcf50c323a211214299"
+    },
+    {
+      "file": "HistoryForge/examples/deccan-reviewed.json",
+      "bytes": 6339,
+      "sha256": "fb844ccd68d9ea60c2d462509142e3325ece1a81b2c16567b80f619e543fca67"
+    },
+    {
+      "file": "HistoryForge/historyforge/__init__.py",
+      "bytes": 88,
+      "sha256": "dcef3e0b90c5be19b370814f35d66e2a315667be46fa7cf9718f23cb0f549691"
+    },
+    {
+      "file": "HistoryForge/historyforge/__main__.py",
+      "bytes": 47,
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "file": "HistoryForge/historyforge/animation.py",
+      "bytes": 7901,
+      "sha256": "2cfa49631cb491a39cc742fcf3890c11fce28fcf846cf4a263f41c3a960f17c5"
+    },
+    {
+      "file": "HistoryForge/historyforge/animation_worker.py",
+      "bytes": 3082,
+      "sha256": "f6395539ce966a4f062d231a54f595d59b61ad57f6a16b8c798911e905666130"
+    },
+    {
+      "file": "HistoryForge/historyforge/cli.py",
+      "bytes": 5220,
+      "sha256": "372ae8b45a17c9839d42e3deb241e6cfb3f4539b3dd05faaa38b1b32df896d4e"
+    },
+    {
+      "file": "HistoryForge/historyforge/comic.py",
+      "bytes": 11924,
+      "sha256": "608cab89d6e203d2810f3d3796b2848e7bccdfc658420e96c50413190f6bb506"
+    },
+    {
+      "file": "HistoryForge/historyforge/narration.py",
+      "bytes": 2945,
+      "sha256": "465bc4ce869fde72b3d2c998a5b1389aebe988d8e8bbe5c038a37af0a178688e"
+    },
+    {
+      "file": "HistoryForge/historyforge/parler_voice.py",
+      "bytes": 10794,
+      "sha256": "7a0ade04cbb8853a82ab8da3f08c22a4aa8ed38803437d90f948e7300a77263c"
+    },
+    {
+      "file": "HistoryForge/historyforge/production.py",
+      "bytes": 20159,
+      "sha256": "b3ec85797cccd2fcfd425ddc74a6ca3c4cf454ecab67a5c3648e3b48f0077879"
+    },
+    {
+      "file": "HistoryForge/historyforge/puppet.py",
+      "bytes": 14714,
+      "sha256": "4a9930ce2223e2ac3f350a57c0fa8ede3148c1d488c25fa061012e1308b16c1c"
+    },
+    {
+      "file": "HistoryForge/historyforge/research.py",
+      "bytes": 9336,
+      "sha256": "5c61ec0b4e5fdf0878bcf9fe5b176a614e166ce6a07e2dd26b5284fb99483383"
+    },
+    {
+      "file": "HistoryForge/historyforge/runtime.py",
+      "bytes": 1545,
+      "sha256": "2e00a1d6111ce90b770490650333724e45d39e6b8753c79e5af8bc75980866ca"
+    },
+    {
+      "file": "HistoryForge/historyforge/slugs.py",
+      "bytes": 811,
+      "sha256": "eaaca59af6fc81cf8724172e8f29b2d60ef4ac69c7210489c6a0711035462040"
+    },
+    {
+      "file": "HistoryForge/historyforge/speech_worker.py",
+      "bytes": 3875,
+      "sha256": "d87e9772d86be1f9a7633522a99e2277b839c06e7a941fd326971ef184ab6faa"
+    },
+    {
+      "file": "HistoryForge/historyforge/storage.py",
+      "bytes": 1752,
+      "sha256": "b7198ca7d012fa6e92ce298caab41d2128d67f8ad6edbf71b2b48c9a00c38d8d"
+    },
+    {
+      "file": "HistoryForge/historyforge/storyboard.py",
+      "bytes": 5858,
+      "sha256": "d267c4adc2be98fc2fe006256c043e539107344b085518b6ae3f1a7ca41452ae"
+    },
+    {
+      "file": "HistoryForge/historyforge/subtitles.py",
+      "bytes": 1249,
+      "sha256": "1eae8704a0f74a781281ee156fff82983544222d5ab43000f55a85c030f0f456"
+    },
+    {
+      "file": "HistoryForge/historyforge/visuals.py",
+      "bytes": 2960,
+      "sha256": "d72bbbbb7b96c06f43000861601a7be4aaae65d006b054273b14bac5da6b90bd"
+    },
+    {
+      "file": "HistoryForge/instructions/AUTOMATION_PLAN.md",
+      "bytes": 6875,
+      "sha256": "879b902cef73dd4b3f990e32a169e476b0cde1dff046bf2ae0f70bea2c4d227b"
+    },
+    {
+      "file": "HistoryForge/instructions/LOCAL_RUNTIME.md",
+      "bytes": 6478,
+      "sha256": "502b2ec0478a01757c5b2741211cbcf44fd71b00f9ed20f58bb91138fa1d7191"
+    },
+    {
+      "file": "HistoryForge/instructions/MEDIA_ATTRIBUTION.md",
+      "bytes": 4577,
+      "sha256": "0c65d7fc33405bb122fd237a22607066724ae3a359a3702cdc4758ad38f6a884"
+    },
+    {
+      "file": "HistoryForge/instructions/ROADMAP.md",
+      "bytes": 16055,
+      "sha256": "1b80fdccb1eb4cf63490cd72ce0d2da401f0993c99d2d56ba6e3a38c3258818d"
+    },
+    {
+      "file": "HistoryForge/MANIFEST.in",
+      "bytes": 467,
+      "sha256": "296e7bada51d40e87c086b671f18c5c6ef6b944700df12e4b51566b54902164f"
+    },
+    {
+      "file": "HistoryForge/Prompts/__init__.py",
+      "bytes": 60,
+      "sha256": "69b437dc95cb05fe0efb1072e681e550334a694a330af1605763f75eefc7dd1f"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/__init__.py",
+      "bytes": 38,
+      "sha256": "93365f5ec60a2373c23f36a97e9a88798bcc94d43224f1905817e5038782dc67"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/base_research_prompt.md",
+      "bytes": 1671,
+      "sha256": "93e58fc54b3fb3c46e5f8c55f77483854490dde4c0b2673744d35f7ab2eba439"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/culture.md",
+      "bytes": 334,
+      "sha256": "ca94a5d9c4e0343dca3e6d50f631477d0efb650ca539e62aa2582c73bfe72ed3"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/economy.md",
+      "bytes": 334,
+      "sha256": "bb79e6cf932a54e813b898a5a3889cb241ee62cae1ca7da567a5c94482283543"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/geography.md",
+      "bytes": 345,
+      "sha256": "a225c0a4aef25ea3551c7fd1cd669cabc852c4d64acaae06c018abb1f874dfcc"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/military.md",
+      "bytes": 335,
+      "sha256": "4845731384f77176c5147cea064148862bda39e532aa5937cded1276a1def9e3"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/political_background.md",
+      "bytes": 1459,
+      "sha256": "1f68cdc0749d516e15b8e2187c346e8655e93e5d23abfa72ec3f3db084043e3b"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/primary_sources.md",
+      "bytes": 422,
+      "sha256": "36bdeda5c911a11f6723a22a0e455e3112ab974a6fdb2257192b5ea04593f05e"
+    },
+    {
+      "file": "HistoryForge/Prompts/Research/timeline.md",
+      "bytes": 334,
+      "sha256": "c0106989769932536780ae25d882a6b6031308562d392fae7658882fd7f5ce01"
+    },
+    {
+      "file": "HistoryForge/pyproject.toml",
+      "bytes": 843,
+      "sha256": "cb2b22d94b62fcd78a7534d3ee65dd66a3d41c3763b636be5f58f14ebe08ec44"
+    },
+    {
+      "file": "HistoryForge/README.md",
+      "bytes": 6537,
+      "sha256": "1b6c17958f9a36a5d49cc53efc052803dd6823aff625955bdfdb797fc47bce41"
+    },
+    {
+      "file": "HistoryForge/scripts/local_runtime.py",
+      "bytes": 12854,
+      "sha256": "8131d1b5803209d9ea40ab5f48da7c3c14a23eb6842b9d3b784a6e15134bd5bb"
+    },
+    {
+      "file": "HistoryForge/scripts/offline_guard/sitecustomize.py",
+      "bytes": 908,
+      "sha256": "ca6bad7f96f474460e6bada1fb3d33d805b669747dbd264ae19c7bee61b5551e"
+    },
+    {
+      "file": "HistoryForge/scripts/setup_media.py",
+      "bytes": 3667,
+      "sha256": "823378563929db89ab7055add6474ce6772e575a41cf769c608f70da703bbcbd"
+    },
+    {
+      "file": "HistoryForge/scripts/verify.py",
+      "bytes": 4131,
+      "sha256": "a2ad260d9bc2c272e9f443d9ab990292c068d5fd51a6f0db5cd73afd42556630"
+    },
+    {
+      "file": "HistoryForge/scripts/verify_compact_pauses.py",
+      "bytes": 7415,
+      "sha256": "13e758d7c9efb56867e119d10b76ec3ed52d8b5d877ef641412d217f34102e2e"
+    },
+    {
+      "file": "HistoryForge/scripts/verify_motion_comic.py",
+      "bytes": 5459,
+      "sha256": "c75e68caf8a661c6b8ffbf2ac6cbd726c90e6aa93637306d39feebac8e900ced"
+    },
+    {
+      "file": "HistoryForge/scripts/verify_offline_2d.py",
+      "bytes": 5513,
+      "sha256": "22ae3ccf2d558ccb4a19a39fd36991bb244acbcd7e9fca09060c750aa27bbd49"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/01_Political_Background.md",
+      "bytes": 4119,
+      "sha256": "9de8d4013feb63e590c5fa88e36abf719adf479574da50802db0195d421089b7"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/02_Geography.md",
+      "bytes": 4415,
+      "sha256": "2723a80b0f90de218c1b4990e87be2caa9a3de34b1a7f192396149ac74e52bd7"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/03_Culture.md",
+      "bytes": 3627,
+      "sha256": "2f81a4f1e3ae34e0f4ff30e404652e630dacf46a4b6fe0fbc496c08dce9be7d8"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/04_Economy.md",
+      "bytes": 4681,
+      "sha256": "d536016b0da917588f46a67ad8727ba1fe8458913e227a163369ee5413565351"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/05_Military.md",
+      "bytes": 5272,
+      "sha256": "681d288d019791cc648db96a6a434839e75cebcedccf8866008909fa95238d12"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/06_Timeline.md",
+      "bytes": 4247,
+      "sha256": "5c253f5ec356bd1649da22db9d87734fbdf02624a4e3fb611ca2d01759af3243"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/07_Primary_Sources.md",
+      "bytes": 4255,
+      "sha256": "3d0a8965b7ab0278513100f7cd5504ceeac573e10f2a97e61cba8a3ec5a33220"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/Research.md",
+      "bytes": 3949,
+      "sha256": "b6a94e95066bb332a7aeea11ecdb1c54495021ee34c58667f7304174e5f605f9"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Research/Episode_01/Research_Prompt.md",
+      "bytes": 831,
+      "sha256": "67a6da73d630f6072044b652237062264108aa2f2fd827d0e3c909556c44277d"
+    },
+    {
+      "file": "HistoryForge/Series/maratha_empire/Series_Bible.json",
+      "bytes": 418,
+      "sha256": "d757f8c26e82d904cb22fab09abb20498c05eb511b6e769ab49bc509b8ecfbfd"
+    },
+    {
+      "file": "HistoryForge/src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "HistoryForge/src/builders/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "HistoryForge/src/builders/series_creator.py",
+      "bytes": 2170,
+      "sha256": "46ed9313de2ff2c15a1792e8d41c2bbdf6c066ae26ebfeac392d4434ebdf42dd"
+    },
+    {
+      "file": "HistoryForge/src/historyforge.py",
+      "bytes": 927,
+      "sha256": "350c524fb25a85cf0fdbd8ba99ab552ec0b7f3210bece42910ae8e43f773ec48"
+    },
+    {
+      "file": "HistoryForge/src/llm_client.py",
+      "bytes": 702,
+      "sha256": "0412eb0efaa76e119d2734bab6aad5b4cacf8c810c529427a9177b50f1cd3f02"
+    },
+    {
+      "file": "HistoryForge/src/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "HistoryForge/src/models/series_model.py",
+      "bytes": 957,
+      "sha256": "4726a1febb38a3950d2d528ddc6c1da02716c9b7755aef130bf2a267c302a8dc"
+    },
+    {
+      "file": "HistoryForge/src/research/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "HistoryForge/src/research/research_consolidator.py",
+      "bytes": 1827,
+      "sha256": "286eb85934e1faf4c7b87c07b5e865e09b83f397852896077dd1b0526ac59768"
+    },
+    {
+      "file": "HistoryForge/src/research/research_manager.py",
+      "bytes": 1725,
+      "sha256": "232c91b73d7f582ab6265a6c56812e0675f462d98c8c5d53bf0791326d0ed0be"
+    },
+    {
+      "file": "HistoryForge/src/research/research_planner.py",
+      "bytes": 3139,
+      "sha256": "2a3aec5f9ae889b42279ed2261735a1530fc82d9e5cfc3d1060ae90d94c02bc9"
+    },
+    {
+      "file": "HistoryForge/src/research_generator.py",
+      "bytes": 3444,
+      "sha256": "6750b53f3709fce2c8258c8c4b76f636e9ff1d58920bee97e782f8a8e4354a0f"
+    },
+    {
+      "file": "HistoryForge/src/research_prompt_builder.py",
+      "bytes": 2648,
+      "sha256": "7c7c11aa4d31ca56a76874cc7a05f9bde078325c233a49a9964e7cfbb9974f17"
+    },
+    {
+      "file": "HistoryForge/src/script_writer.py",
+      "bytes": 2139,
+      "sha256": "09dff00011956cb7ad7552e6558acc9d546a4492eda772ea07eddd78ba2f542f"
+    },
+    {
+      "file": "HistoryForge/tests/test_animation.py",
+      "bytes": 3699,
+      "sha256": "72337bc40a85e46fcf838d79288dcbac30ab90adcdd3bfa5cb853d8dc1f8100a"
+    },
+    {
+      "file": "HistoryForge/tests/test_comic.py",
+      "bytes": 2054,
+      "sha256": "6d391da6b1a63179d02bd0bf04b236d0a5d77ef47bd965a24c4f09cb3273699c"
+    },
+    {
+      "file": "HistoryForge/tests/test_legacy.py",
+      "bytes": 3655,
+      "sha256": "b7914fbbc1582029ac59af12ef4e817319345598cc6ea49c27921ba25e0215d4"
+    },
+    {
+      "file": "HistoryForge/tests/test_local_runtime.py",
+      "bytes": 2079,
+      "sha256": "4535ed9ba65e231358816d13d584f5c1dc811d7b9381ff439e4c657c07dc0c77"
+    },
+    {
+      "file": "HistoryForge/tests/test_narration.py",
+      "bytes": 4423,
+      "sha256": "d42fd2a93071f28465a44a6038e9a67a8f827534a2c214008d9aea9c637b778f"
+    },
+    {
+      "file": "HistoryForge/tests/test_parler_voice.py",
+      "bytes": 4312,
+      "sha256": "33603be22b02d2b6f488efcb3b281fc617d901d567bf40be6818ddfe61b1a887"
+    },
+    {
+      "file": "HistoryForge/tests/test_pauses.py",
+      "bytes": 3939,
+      "sha256": "049eaefee8f56e75af94d7e91f78091cec3a5a321bb8ebf56440f335f304ac41"
+    },
+    {
+      "file": "HistoryForge/tests/test_production.py",
+      "bytes": 5596,
+      "sha256": "78b84cd39eccc7047b9afdab29422b5b78d2040ca172c7116a64c964816400db"
+    },
+    {
+      "file": "HistoryForge/tests/test_research.py",
+      "bytes": 3389,
+      "sha256": "51d9d4439c4ad2833c2a31c63f098634e0a7a2b163529baaf34a0688658ed19b"
+    },
+    {
+      "file": "HistoryForge/tests/test_runtime_paths.py",
+      "bytes": 2640,
+      "sha256": "4f5915b7e926b2e048c851c504fd8e2ef0ee4ffe688667b1bb47136ab1e950b9"
+    },
+    {
+      "file": "HistoryForge/tests/test_slugs.py",
+      "bytes": 877,
+      "sha256": "9f42e271a0e0d8398b952fa745990fcf3e8f85be82f4ae340517c905054e6480"
+    },
+    {
+      "file": "HistoryForge/tests/test_storyboard.py",
+      "bytes": 4665,
+      "sha256": "0720789775aa5640ce0e2e7848324d68a63dd6babb9b69ee945254d06ef87358"
+    },
+    {
+      "file": "HistoryForge/USAGE.md",
+      "bytes": 34696,
+      "sha256": "fd496ea2abe48b0d97f6bfd59060630e0cc2d254d4360fb30256d6106fb56052"
+    },
+    {
+      "file": "HistoryForge/uv.lock",
+      "bytes": 64685,
+      "sha256": "188bb91e4d738dba2b31c4a35e9755406daf671f2ba353ca1d3d9063c2d446ee"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2911,
+      "sha256": "1b3bc65f167815faa957d2e2a44e4518e3d43a2e5e765701a5d155ac44bdd547"
+    },
+    {
+      "file": "RESTORE.md",
+      "bytes": 7275,
+      "sha256": "392fec907d3d6697c16ab7e6df4471166a392bde01978658930f83eb5aba30a2"
+    },
+    {
+      "file": "setup/bootstrap.py",
+      "bytes": 33850,
+      "sha256": "a8d08cf6922584ecf80b730aa54de1c6f76e56ec6f9288191a9a4cc88b2c96c0"
+    },
+    {
+      "file": "setup/dependencies.json",
+      "bytes": 2558,
+      "sha256": "f30e285d224023d101d373ff3574974cfee90ab29e8f8455acb74ab953e6a725"
+    },
+    {
+      "file": "setup/export_github.py",
+      "bytes": 4994,
+      "sha256": "75b48a9f6623b05256870569bee92e1a076c999bf36a031a6882d3da15f47218"
+    },
+    {
+      "file": "setup/locks/chatterbox.txt",
+      "bytes": 1213,
+      "sha256": "d1ac00287e71beea1f665418bbf9f2bf8b045e06a1e7a5614ca3a9a9a52cb23e"
+    },
+    {
+      "file": "setup/locks/comfyui.txt",
+      "bytes": 1632,
+      "sha256": "c0d602ed8b0bdbd9403a8e9f6d265b84bf03b54dad40553170238c6eb486ec95"
+    },
+    {
+      "file": "setup/locks/history.txt",
+      "bytes": 15,
+      "sha256": "41b54a6fb2918667ca47a61d73b522629d84490f3d78f0f20b21135faba10d35"
+    },
+    {
+      "file": "setup/locks/news-core.txt",
+      "bytes": 183,
+      "sha256": "09ad905eeca59dd75f2845c9c602ed33b7f67e6afbece5747528805bf4156090"
+    },
+    {
+      "file": "setup/locks/parler.txt",
+      "bytes": 1834,
+      "sha256": "7e872b20cf695936e3b541f3e7b590c085cd2796333178186b911a9666f59ed6"
+    },
+    {
+      "file": "setup/manifests/chatterbox-approval.json",
+      "bytes": 15960,
+      "sha256": "7e52daf9705a52c53a49b9d86c6e4309429582d82132f99413c1aceb426c9006"
+    },
+    {
+      "file": "setup/manifests/description-tokenizer.json",
+      "bytes": 760,
+      "sha256": "5f62e09ef671043064d524d6bfbfc866668a13e60bebc9a282e9331bbab2bb91"
+    },
+    {
+      "file": "setup/manifests/parler.json",
+      "bytes": 1924,
+      "sha256": "80b8d3326ee92dd1ea2d171c51e506844a710a88bbf3c7c5403c1a6da63f7384"
+    },
+    {
+      "file": "setup/System.ps1",
+      "bytes": 3621,
+      "sha256": "79949eb70ab1ff1752cd6d23e8b7a5dbf68ba8c2c1162c31fa6c70c3f6f6aefd"
+    },
+    {
+      "file": "setup/Test-System.ps1",
+      "bytes": 1422,
+      "sha256": "45156edcd047b035904baa35f7726ef7464c8bfc8235ece52dfad136c5259fd0"
+    },
+    {
+      "file": "setup/test_bootstrap.py",
+      "bytes": 6691,
+      "sha256": "95482dee27e52ac6aebb281952d4f9801c6aa42a4abd4bcb7339146e0f29dc16"
+    },
+    {
+      "file": "Setup.cmd",
+      "bytes": 98,
+      "sha256": "28f71a3a962a5fbada4f01327ebbd6005d384cabf6c39a511e673a91b4c81192"
+    },
+    {
+      "file": "Setup.ps1",
+      "bytes": 6405,
+      "sha256": "bbe48c90f56cd6455405a2697c2add1430405a685e445167df5c2f6e68ec6b99"
+    },
+    {
+      "file": "Start-HistoryForge.ps1",
+      "bytes": 593,
+      "sha256": "27760c46ba69ee63349ddd6dfb296d6dfd9687f6998ee359df579921fb3c8ae3"
+    },
+    {
+      "file": "Start-LocalAI.ps1",
+      "bytes": 473,
+      "sha256": "eecfdefb7d3db2792e5588f0ca457203f36d386fddc3fdca19aac8c15d1e6993"
+    }
+  ],
+  "hash_scope": "Git blob bytes after .gitattributes normalization; verify with git show HEAD:<file>"
+}

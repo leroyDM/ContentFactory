@@ -1,0 +1,1 @@
+Output only these five uppercase letters, with no punctuation, quotes, or explanation: READY

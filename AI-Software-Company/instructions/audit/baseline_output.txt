@@ -1,0 +1,20 @@
+﻿Python: 3.11.9
+Python 3.12+ requirement met: False
+pytest importable: False
+ollama importable: False
+Empty research prompts (6): culture.md, economy.md, geography.md, military.md, primary_sources.md, timeline.md
+Archive entries identical to current instruction files: 17/17
+Limits: no provider calls, package build, historical fact validation, or V1 acceptance test.
+test_consolidation_is_repeatable (__main__.ExistingBehaviorAudit.test_consolidation_is_repeatable) ... ok
+test_episode_prompt_contains_runtime_context (__main__.ExistingBehaviorAudit.test_episode_prompt_contains_runtime_context) ... ok
+test_missing_series_reports_error (__main__.ExistingBehaviorAudit.test_missing_series_reports_error) ... ok
+test_python_sources_compile (__main__.ExistingBehaviorAudit.test_python_sources_compile) ... Compiled 16 Python source files in memory
+ok
+test_research_plan_references_existing_files (__main__.ExistingBehaviorAudit.test_research_plan_references_existing_files) ... ok
+test_script_template_returns_context (__main__.ExistingBehaviorAudit.test_script_template_returns_context) ... ok
+test_series_creation_and_loading (__main__.ExistingBehaviorAudit.test_series_creation_and_loading) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.122s
+
+OK

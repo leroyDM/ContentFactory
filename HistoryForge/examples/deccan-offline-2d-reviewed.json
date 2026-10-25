@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "title": "India Before Shivaji: The Deccan",
+  "series": "Maratha Empire",
+  "language": "hi-en",
+  "subtitle_language": "en",
+  "sources": [
+    {
+      "id": "met-art",
+      "title": "Islamic Art of the Deccan — The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/islamic-art-of-the-deccan",
+      "accessed": "2026-09-19",
+      "locator": "Marika Sardar, October 1, 2003; opening geography paragraph and discussion of successor courts.",
+      "notes": "Museum scholarly synthesis, not a contemporary primary document. Supports plateau geography and court arts. Paraphrased; no museum images reproduced."
+    },
+    {
+      "id": "met-galleries",
+      "title": "Sultans of Deccan India: Exhibition Galleries — The Met",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans/exhibition-galleries",
+      "accessed": "2026-09-19",
+      "locator": "Introduction and introductory gallery text by Navina Najat Haidar and Marika Sardar.",
+      "notes": "Supports the five successor sultanates and artistic exchange. Exact disputed transition dates are omitted."
+    },
+    {
+      "id": "met-exhibition",
+      "title": "Sultans of Deccan India, 1500–1700 — The Met",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans",
+      "accessed": "2026-09-19",
+      "locator": "Exhibition overview: international movement of artists, poets and traders; courtly arts.",
+      "notes": "Supports international connections. This short introduction does not claim comprehensive coverage of Deccan society."
+    }
+  ],
+  "claims": [
+    {
+      "id": "geography",
+      "title": "A plateau in south-central India",
+      "classification": "established",
+      "source_ids": [
+        "met-art"
+      ],
+      "hi": "शिवाजी की कहानी समझने के लिए, पहले दक्कन का background समझते हैं। दक्कन, भारत के दक्षिण-मध्य हिस्से में फैला एक पठार है। यहाँ की ज़मीन और माहौल, उस दौर की कहानी समझने में मदद करते हैं।",
+      "en": "To understand Shivaji's story, let's first explore the Deccan's background. The Deccan is a plateau in south-central India. Its landscape helps us understand the story of this period.",
+      "visual_prompt": "Historically inspired 2D illustration: Deccan plateau with basalt hills, river and distant fort. No assertion of exact historical appearance; source references support the narration, not depicted details.",
+      "beats": [
+        {
+          "hi": "शिवाजी की कहानी समझने के लिए, पहले दक्कन का background समझते हैं।",
+          "en": "To understand Shivaji's story, let's first explore the Deccan's background.",
+          "label": "Before Shivaji: the Deccan"
+        },
+        {
+          "hi": "दक्कन, भारत के दक्षिण-मध्य हिस्से में फैला एक पठार है।",
+          "en": "The Deccan is a plateau in south-central India.",
+          "label": "South-central India / a plateau"
+        },
+        {
+          "hi": "यहाँ की ज़मीन और माहौल, उस दौर की कहानी समझने में मदद करते हैं।",
+          "en": "Its landscape helps us understand the story of this period.",
+          "label": "Landscape sets the scene"
+        }
+      ]
+    },
+    {
+      "id": "courts",
+      "title": "Five successor sultanates",
+      "classification": "established",
+      "source_ids": [
+        "met-galleries"
+      ],
+      "hi": "बहमनी सत्ता के बिखरने के बाद, यहाँ पाँच सल्तनतें उभरीं। अहमदनगर, बरार, बीदर, बीजापुर और गोलकुंडा। इनके दरबार, राजनीति और culture के बड़े केंद्र बने।",
+      "en": "Five sultanates emerged after Bahmani power fragmented. Ahmadnagar, Berar, Bidar, Bijapur and Golconda. Their courts became important political and cultural centres.",
+      "visual_prompt": "Historically inspired 2D illustration: Composite Deccan court and fort city; no named ruler or exact reconstruction. No assertion of exact historical appearance; source references support the narration, not depicted details.",
+      "beats": [
+        {
+          "hi": "बहमनी सत्ता के बिखरने के बाद, यहाँ पाँच सल्तनतें उभरीं।",
+          "en": "Five sultanates emerged after Bahmani power fragmented.",
+          "label": "From Bahmani power to five sultanates"
+        },
+        {
+          "hi": "अहमदनगर, बरार, बीदर, बीजापुर और गोलकुंडा।",
+          "en": "Ahmadnagar, Berar, Bidar, Bijapur and Golconda.",
+          "label": "Five courts / five centres"
+        },
+        {
+          "hi": "इनके दरबार, राजनीति और culture के बड़े केंद्र बने।",
+          "en": "Their courts became important political and cultural centres.",
+          "label": "Politics and culture"
+        }
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "A world of connections",
+      "classification": "established",
+      "source_ids": [
+        "met-exhibition"
+      ],
+      "hi": "दक्कन का दुनिया के कई हिस्सों से connection था। ईरान, तुर्की, अफ्रीका और यूरोप से कलाकार, कवि और व्यापारी यहाँ आए। इस मेल-जोल ने यहाँ के culture को कई अलग परंपराओं से जोड़ा।",
+      "en": "The Deccan was connected to many parts of the world. Artists, poets and traders came from Iran, Turkey, Africa and Europe. These exchanges connected court culture with different traditions.",
+      "visual_prompt": "Historically inspired 2D illustration: Travellers, traders, manuscripts and textiles in a composite Deccan courtyard. No assertion of exact historical appearance; source references support the narration, not depicted details.",
+      "beats": [
+        {
+          "hi": "दक्कन का दुनिया के कई हिस्सों से connection था।",
+          "en": "The Deccan was connected to many parts of the world.",
+          "label": "A connected world"
+        },
+        {
+          "hi": "ईरान, तुर्की, अफ्रीका और यूरोप से कलाकार, कवि और व्यापारी यहाँ आए।",
+          "en": "Artists, poets and traders came from Iran, Turkey, Africa and Europe.",
+          "label": "Artists / poets / traders"
+        },
+        {
+          "hi": "इस मेल-जोल ने यहाँ के culture को कई अलग परंपराओं से जोड़ा।",
+          "en": "These exchanges connected court culture with different traditions.",
+          "label": "Traditions meet"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "title": "History beyond the battlefield",
+      "classification": "established",
+      "source_ids": [
+        "met-art"
+      ],
+      "hi": "दरबारों में painting, धातु का काम और पत्थर की नक्काशी को बढ़ावा मिला। इसलिए, दक्कन की कहानी सिर्फ लड़ाइयों तक सीमित नहीं है। यहाँ की art और architecture भी, उस दौर को समझने का अहम ज़रिया हैं।",
+      "en": "The courts supported painting, metalwork and stone carving. The Deccan's story is about more than battles. Its art and architecture also help us understand the period.",
+      "visual_prompt": "Historically inspired 2D illustration: Miniature painter, metalworker and stone carver in an illustrative workshop. No assertion of exact historical appearance; source references support the narration, not depicted details.",
+      "beats": [
+        {
+          "hi": "दरबारों में painting, धातु का काम और पत्थर की नक्काशी को बढ़ावा मिला।",
+          "en": "The courts supported painting, metalwork and stone carving.",
+          "label": "Painting / metalwork / stone carving"
+        },
+        {
+          "hi": "इसलिए, दक्कन की कहानी सिर्फ लड़ाइयों तक सीमित नहीं है।",
+          "en": "The Deccan's story is about more than battles.",
+          "label": "History beyond battles"
+        },
+        {
+          "hi": "यहाँ की art और architecture भी, उस दौर को समझने का अहम ज़रिया हैं।",
+          "en": "Its art and architecture also help us understand the period.",
+          "label": "Art and architecture tell the story"
+        }
+      ]
+    }
+  ],
+  "pronunciations": {
+    "background": "बैकग्राउंड",
+    "culture": "कल्चर",
+    "connection": "कनेक्शन",
+    "painting": "पेंटिंग",
+    "art": "आर्ट",
+    "architecture": "आर्किटेक्चर"
+  },
+  "review": {
+    "approved": true,
+    "reviewer": "Codex editorial revision requested by user",
+    "notes": "Keep the English terms audible in a Hindi-led sentence. Override the automatic retroflex ending of art and the automatic second-syllable stress/long vowel in architecture. These are explicit first-syllable-stress pronunciation targets; final listener acceptance remains pending. Historical claims and translations remain those of the previously source-reviewed pack.",
+    "at": "2026-09-19T20:29:14.858891+00:00",
+    "digest": "edb151c1dc0b34851e5e949d9679662f9295eff2bdfa9c7c1a20d29d86791ffe"
+  },
+  "phonemes": {
+    "art": "ˈɑːɾt",
+    "architecture": "ˈɑːɾkɪtɛktʃəɾ"
+  }
+}

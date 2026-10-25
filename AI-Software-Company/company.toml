@@ -1,0 +1,15 @@
+[project]
+id = "ai-software-company"
+
+[logging]
+level = "INFO"
+
+[ollama]
+base_url = "http://127.0.0.1:11434"
+model = "qwen3:8b"
+timeout_seconds = 300
+num_ctx = 4096
+num_predict = 512
+temperature = 0.0
+think = false
+keep_alive_seconds = 0

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+# These project assets can be hash-bound. Preserve their bytes exactly.
+HistoryForge/assets/** -text
+HistoryForge/Series/** -text
+HistoryForge/examples/** -text
+assets/seed/** -text
+setup/manifests/** -text

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "project": "contentfactory",
+  "python": "3.12.13",
+  "uv": {
+    "version": "0.13.5",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.13.5/uv-x86_64-pc-windows-msvc.zip",
+    "sha256": "a38b8d1902b7cfbc76b423ba1bb456f623f42064cdc72628b6075b89afd1019a"
+  },
+  "ffmpeg": {
+    "version": "9.0.1",
+    "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.1-essentials_build.zip",
+    "sha256": "fec81ae03971d9dd4be3ebe02e263bd2ec1d789483f931bdba5f5715e65da2e9"
+  },
+  "ollama": {
+    "version": "0.40.11",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.11/ollama-windows-amd64.zip",
+    "sha256": "bda4a493ba8a7c24d57263cd843cd68cee84f44aed4299eeed532acad7eda12a"
+  },
+  "torch": {
+    "parler": {
+      "torch": "2.5.1",
+      "torchaudio": "2.5.1",
+      "cuda": "cu121"
+    },
+    "chatterbox": {
+      "torch": "2.8.0",
+      "torchaudio": "2.8.0",
+      "cuda": "cu128"
+    },
+    "comfyui": {
+      "torch": "2.11.0",
+      "torchaudio": "2.11.0",
+      "torchvision": "0.26.0",
+      "cuda": "cu126"
+    }
+  },
+  "source_packages": {
+    "parler-tts": {
+      "version": "0.2.2",
+      "commit": "d108732cd57788ec86bc857d99a6cabd66663d68"
+    },
+    "descript-audiotools": {
+      "version": "0.7.4",
+      "commit": "348ebf2034ce24e2a91a553e3171cb00c0c71678"
+    }
+  },
+  "comfyui": {
+    "version": "0.36.0",
+    "commit": "ee71d5c4993f29086b27fde1629a945ae48425bf",
+    "url": "https://github.com/Comfy-Org/ComfyUI/archive/ee71d5c4993f29086b27fde1629a945ae48425bf.zip",
+    "sha256": "b0c7ba63f3358dd220bccbb2fff4097d212e846286e728281056fff67e812ff6"
+  },
+  "checkpoint": {
+    "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "file": "v1-5-pruned-emaonly.safetensors",
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa"
+  },
+  "ollama_models": [
+    "qwen3:8b"
+  ],
+  "minimum_full_ram_gib": 16,
+  "recommended_full_ram_gib": 32,
+  "fresh_install_free_gib": 45,
+  "components": [
+    "Python 3.12",
+    "uv package installer",
+    "FFmpeg and ffprobe",
+    "HistoryForge and framework",
+    "Indic Parler voice",
+    "Ollama and Qwen3:8b",
+    "ComfyUI and SD1.5 artwork"
+  ],
+  "high_checkpoint": {
+    "repository": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "file": "sd_xl_base_1.0.safetensors",
+    "bytes": 6938078334,
+    "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+  }
+}

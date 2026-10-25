@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "historyforge"
+version = "0.1.0"
+description = "Local, evidence-based historical documentary production"
+requires-python = ">=3.12"
+dependencies = ["ai-software-company>=0.1.0"]
+
+[project.optional-dependencies]
+media = ["kokoro-onnx>=0.4,<1", "Pillow>=11,<13"]
+
+[project.scripts]
+historyforge = "historyforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["historyforge*", "src*", "Prompts*"]
+
+[tool.setuptools.package-data]
+"Prompts.Research" = ["*.md"]
+
+[tool.uv.sources]
+ai-software-company = {path = "../AI-Software-Company", editable = true}
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "build>=1,<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["media: actual local speech and video integration"]

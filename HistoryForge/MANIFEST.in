@@ -1,0 +1,14 @@
+include README.md AGENTS.md uv.lock
+recursive-include Prompts *.md
+recursive-include examples *.json
+recursive-include config *.json
+recursive-include assets *.json *.png
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include instructions *.md *.json
+include instructions/evidence/local-qwen-setup/comfy-requirements.lock.txt
+include instructions/evidence/local-qwen-setup/smoke/reference.png
+prune Output
+prune Series
+prune .tools
+prune .venv

@@ -1,0 +1,11 @@
+{
+  "base_pack": "examples/deccan-modern-hindi-reviewed.json",
+  "replacement_final_beat": {
+    "hi": "यहाँ की art और architecture भी, उस दौर को समझने का अहम ज़रिया हैं।",
+    "en": "Its art and architecture also help us understand the period.",
+    "label": "Art and architecture tell the story"
+  },
+  "pronunciations": {"art": "आर्ट", "architecture": "आर्किटेक्चर"},
+  "phonemes": {"art": "ˈɑːɾt", "architecture": "ˈɑːɾkɪtɛktʃəɾ"},
+  "notes": "Keep the English terms audible in a Hindi-led sentence. Override the automatic retroflex ending of art and the automatic second-syllable stress/long vowel in architecture. These are explicit first-syllable-stress pronunciation targets; final listener acceptance remains pending. Historical claims and translations remain those of the previously source-reviewed pack."
+}

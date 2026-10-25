@@ -1,0 +1,6 @@
+{
+  "tests": {
+    "argv": ["G:\\ContentFactory\\AI-Software-Company\\.venv\\Scripts\\python.exe", "-m", "unittest", "discover", "-s", "tests", "-v"],
+    "timeout_seconds": 120
+  }
+}

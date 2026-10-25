@@ -1,0 +1,93 @@
+{
+  "beats": [
+    [
+      {
+        "hi": "शिवाजी की story समझने से पहले, चलिए Deccan की दुनिया देखते हैं।",
+        "en": "Before Shivaji's story, let's explore the world of the Deccan.",
+        "label": "Before Shivaji: the Deccan"
+      },
+      {
+        "hi": "Deccan, यानी south-central India का एक बड़ा plateau।",
+        "en": "The Deccan is a broad plateau in south-central India.",
+        "label": "South-central India / a plateau"
+      },
+      {
+        "hi": "इस landscape को समझना, उस दौर की history का starting point है।",
+        "en": "Its landscape is a starting point for understanding this history.",
+        "label": "Landscape sets the scene"
+      }
+    ],
+    [
+      {
+        "hi": "बहमनी सत्ता बिखरी, तो यहाँ five sultanates उभरीं।",
+        "en": "Five sultanates emerged as Bahmani power fragmented.",
+        "label": "From Bahmani power to five sultanates"
+      },
+      {
+        "hi": "अहमदनगर, बरार, बीदर, बीजापुर और गोलकुंडा।",
+        "en": "Ahmadnagar, Berar, Bidar, Bijapur and Golconda.",
+        "label": "Five courts / five centres"
+      },
+      {
+        "hi": "ये courts, politics और culture के बड़े centres बने।",
+        "en": "These courts became major political and cultural centres.",
+        "label": "Politics and culture"
+      }
+    ],
+    [
+      {
+        "hi": "लेकिन Deccan की story सिर्फ local नहीं थी।",
+        "en": "The Deccan's story reached beyond the region.",
+        "label": "A connected world"
+      },
+      {
+        "hi": "Iran, Turkey, Africa और Europe से artists, poets और traders यहाँ आए।",
+        "en": "Artists, poets and traders came from Iran, Turkey, Africa and Europe.",
+        "label": "Artists / poets / traders"
+      },
+      {
+        "hi": "इन connections ने court culture को कई traditions से जोड़ा।",
+        "en": "These connections brought different traditions into court culture.",
+        "label": "Traditions meet"
+      }
+    ],
+    [
+      {
+        "hi": "दरबारों ने painting, metalwork और stone carving को support किया।",
+        "en": "The courts supported painting, metalwork and stone carving.",
+        "label": "Painting / metalwork / stone carving"
+      },
+      {
+        "hi": "तो Deccan को सिर्फ battles से मत समझिए।",
+        "en": "There is more to Deccan history than battles.",
+        "label": "History beyond battles"
+      },
+      {
+        "hi": "यहाँ की art और architecture भी, हमें उस दौर की story सुनाती हैं।",
+        "en": "Its art and architecture also tell us about the period.",
+        "label": "Art and architecture tell the story"
+      }
+    ]
+  ],
+  "prompts": {
+    "generator": "Built-in image_gen",
+    "prompts": [
+      {
+        "id": "plateau",
+        "prompt": "Use case: historical-scene. Asset type: full-bleed background illustration for a 16:9 2D animated history documentary about the Deccan in the 1500s, before Shivaji. Style: richly detailed hand-painted 2D editorial animation, ink outlines, paper texture, warm sandstone and terracotta, muted teal and indigo shadows, restrained gold light. Cinematic landscape composition, layered depth suitable for slow camera motion; content across the entire canvas. No words, no captions, no letters, no watermark, no borders. Historically inspired educational illustration, not a claimed exact reconstruction. No modern objects, no modern flags, no Mughal Taj Mahal. Wide panoramic Deccan plateau in south-central India: flat-topped basalt hills, rugged escarpments, winding river through a valley, dry grass and green fields, small distant stone hill fort and winding footpath, warm morning sky with layered clouds. Terrain and geography are the subject. Keep the middle and lower picture rich with landscape, no blank title-card area."
+      },
+      {
+        "id": "courts",
+        "prompt": "Use case: historical-scene. Asset type: full-bleed background illustration for a 16:9 2D animated history documentary about the Deccan in the 1500s, before Shivaji. Style: richly detailed hand-painted 2D editorial animation, ink outlines, paper texture, warm sandstone and terracotta, muted teal and indigo shadows, restrained gold light. Cinematic landscape composition, layered depth suitable for slow camera motion; content across the entire canvas. No words, no captions, no letters, no watermark, no borders. Historically inspired educational illustration, not a claimed exact reconstruction. No modern objects, no modern flags, no Mughal Taj Mahal. A bustling Deccan sultanate court and fortified city, circa 1500s: basalt and sandstone fort walls, arched gateways, courtyards, smaller domed halls, market roofs and garden channels. Wide establishing shot at human eye level, with several small figures in period tunics and wrapped headwear moving through the courtyard. This is a composite illustrative court, not a specific identifiable ruler or monument. Avoid extravagant fantasy palaces."
+      },
+      {
+        "id": "connections",
+        "prompt": "Use case: historical-scene. Asset type: full-bleed background illustration for a 16:9 2D animated history documentary about the Deccan in the 1500s, before Shivaji. Style: richly detailed hand-painted 2D editorial animation, ink outlines, paper texture, warm sandstone and terracotta, muted teal and indigo shadows, restrained gold light. Cinematic landscape composition, layered depth suitable for slow camera motion; content across the entire canvas. No words, no captions, no letters, no watermark, no borders. Historically inspired educational illustration, not a claimed exact reconstruction. No modern objects, no modern flags, no Mughal Taj Mahal. Deccan trading courtyard in the 1500s: Indian, Persian, West Asian and African merchants and travelling scholars meeting respectfully, carrying rolled textiles, bound manuscripts and baskets; a pack animal and distant sailing boat visible beyond arched gateway to suggest travel. Wide cinematic composition, faces naturally distinct, uncluttered readable actions, period-appropriate garments, no invented named people. Focus on cultural exchange, travelers and movement."
+      },
+      {
+        "id": "workshop",
+        "prompt": "Use case: historical-scene. Asset type: full-bleed background illustration for a 16:9 2D animated history documentary about the Deccan in the 1500s, before Shivaji. Style: richly detailed hand-painted 2D editorial animation, ink outlines, paper texture, warm sandstone and terracotta, muted teal and indigo shadows, restrained gold light. Cinematic landscape composition, layered depth suitable for slow camera motion; content across the entire canvas. No words, no captions, no letters, no watermark, no borders. Historically inspired educational illustration, not a claimed exact reconstruction. No modern objects, no modern flags, no Mughal Taj Mahal. Three artisans in a Deccan court workshop in the 1500s: on the left a seated miniature painter working with fine brush and pigments on a small manuscript page, in the middle a metalworker engraving a dark metal vessel with silver floral inlay, on the right a stone carver carefully chiselling a floral stone panel. Wide shot through a shaded arched workshop with amber afternoon light, hands and tools anatomically correct. All three crafts clearly visible; no legible writing."
+      }
+    ]
+  }
+}
