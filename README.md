@@ -7,6 +7,42 @@ The two active content projects are **HistoryForge** and **News Studio**.
 reuses compatible existing installations. [DEPENDENCIES.md](DEPENDENCIES.md)
 lists the packages, tools and model manifests. Machine paths are kept out of Git.
 
+After setup, open PowerShell in this folder and run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-LocalAI.ps1
+```
+
+Then follow [HistoryForge's content and production guide](HistoryForge/USAGE.md).
+News Studio has its own [repository](https://github.com/leroyDM/News-Channel): run
+its `Setup.cmd`, then double-click `Open News Studio.vbs` in that cloned folder.
+Your saved videos and private working data need a separate backup before a reset.
+
+## Original local installation
+
+The paths below describe the original PC before portable setup. New clones use
+the paths saved in `.runtime.json` and the launchers above; they do not need a
+`G:` drive or copies of the old virtual environments.
+
+After setup, open PowerShell in this folder and run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-LocalAI.ps1
+```
+
+Then follow [HistoryForge's content and production guide](HistoryForge/USAGE.md).
+News Studio has its own [repository](https://github.com/leroyDM/News-Channel): run
+its `Setup.cmd`, then double-click `Open News Studio.vbs` in that cloned folder.
+Your saved videos and private working data need a separate backup before a reset.
+
+## Original local installation
+
+The paths below describe the original PC before portable setup. New clones use
+the paths saved in `.runtime.json` and the launchers above; they do not need a
+`G:` drive or copies of the old virtual environments.
+
 | Project | Location | How to use it |
 | --- | --- | --- |
 | HistoryForge | `G:\ContentFactory\HistoryForge` | Follow [HistoryForge's guide](HistoryForge/README.md) to make a history video from reviewed content. |

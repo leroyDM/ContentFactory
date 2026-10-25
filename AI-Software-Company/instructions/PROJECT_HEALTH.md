@@ -1,5 +1,11 @@
 # AI Software Company — Project Health
 
+Portable restore kit, 2026-10-25: the workspace now includes a hardware-aware
+Windows installer and source-only GitHub export. A clean Core restore installs
+this framework and HistoryForge from their local source and passes import/tool
+checks. Framework runtime code is unchanged. See [RESTORE.md](../../RESTORE.md)
+for new-PC setup, shared dependencies, model choices and the tested scope.
+
 Shared runtime cleanup, 2026-10-25: the framework's existing CPython 3.12.13 base
 now also supports both approved News/History voice environments. Retired
 installation-test environments and empty scaffolding were removed; the canonical

@@ -148,8 +148,8 @@
     },
     {
       "file": "AI-Software-Company/instructions/PROJECT_HEALTH.md",
-      "bytes": 9394,
-      "sha256": "28fe683b83b931853579744e31a5c680d0b17e3326eaece4bfd81f1cec9bc8be"
+      "bytes": 9786,
+      "sha256": "1de6df3f9f0a8ab5b2f4f344ad3e27fa94d7f8baf4d13b9d530fbff1ce4d49f1"
     },
     {
       "file": "AI-Software-Company/instructions/PROJECT_STATE.md",
@@ -1013,8 +1013,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 2911,
-      "sha256": "1b3bc65f167815faa957d2e2a44e4518e3d43a2e5e765701a5d155ac44bdd547"
+      "bytes": 4535,
+      "sha256": "200788a0489065459aaf114ce87b6f6e745e9ea51e6c51f2432b8c71acf8cdfb"
     },
     {
       "file": "RESTORE.md",
