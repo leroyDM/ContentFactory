@@ -51,28 +51,19 @@ Look for **"status": "ready"** in the result. If you see it, go to Step 3.
 <details>
 <summary>If you are setting up a fresh copy, or the required files are missing</summary>
 
-You need Windows, Python 3.12 or newer, and the `uv` installer.
-Keep these two project folders beside each other:
-
-```text
-G:\ContentFactory\HistoryForge
-G:\ContentFactory\AI-Software-Company
-```
-
-From the HistoryForge folder, run these commands one at a time:
+Use the ContentFactory workspace installer. It installs missing Python,
+FFmpeg, the shared News-approved Chatterbox voice, Ollama and image tools when
+the hardware supports full generation.
 
 ```powershell
-uv sync --extra media --frozen
-& '.\.venv\Scripts\python.exe' '.\scripts\setup_media.py'
-& '.\.venv\Scripts\python.exe' -m historyforge doctor --root .
+Set-Location -LiteralPath '..'
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Setup.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
 ```
 
-The first command installs the project's Python packages. The second downloads
-the video tools. Aman uses the already installed local runtime recorded in config/voice.json. The third checks that they are ready. Initial setup
-needs internet access and time for the downloads.
-
-On this PC, keep G:\News - Channel\.venv-parler and Models\IndicParler available; HistoryForge reuses that approved Aman installation. A fresh PC also needs those approved local assets and matching config/voice.json paths. The optional AI
-image tools have a separate setup described in [the detailed guide](USAGE.md#4-installation-and-readiness).
+Choose the same install drive/root for both projects. Follow
+[INSTRUCTIONS.md](../INSTRUCTIONS.md) for the complete fresh-clone procedure.
+Initial installation needs internet access; compatible existing components are reused.
 
 </details>
 

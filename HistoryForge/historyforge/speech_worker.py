@@ -13,11 +13,11 @@ def main():
     pause_style = sys.argv[6] if len(sys.argv)>6 else 'standard'
     if voice == 'Aman':
         import subprocess
-        from .parler_voice import configuration
+        from .chatterbox_voice import configuration
         config, _ = configuration(root)
         if speed != 1.0:
             raise ValueError('Aman keeps the approved pace; use --speed 1.0.')
-        subprocess.run([config['python'], '-X', 'utf8', str(Path(__file__).with_name('parler_voice.py')),
+        subprocess.run([config['python'], '-X', 'utf8', str(Path(__file__).with_name('chatterbox_voice.py')),
                        str(root), str(job), str(output), str(speed), voice, pause_style],
                        check=True, timeout=7200, stdout=sys.stdout, stderr=sys.stderr,
                        creationflags=subprocess.CREATE_NO_WINDOW if sys.platform=='win32' else 0)

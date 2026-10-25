@@ -4,7 +4,7 @@ import pytest
 from historyforge.runtime import media_tool, media_manifest, windows_font
 from historyforge.storage import save, sha
 from historyforge.research import ValidationError
-from historyforge.parler_voice import configuration
+from historyforge.chatterbox_voice import configuration
 
 
 def test_media_tools_can_live_on_an_explicit_external_root(tmp_path):
@@ -33,20 +33,22 @@ def test_font_uses_actual_windows_directory(monkeypatch):
 
 
 def test_fresh_clone_uses_template_and_local_voice_paths(tmp_path):
+    import shutil
     root = tmp_path / 'Checkout' / 'HistoryForge'
     (root / 'config').mkdir(parents=True)
+    (root.parent/'setup').mkdir()
+    engine = root.parent/'setup/voice_engine.py'
+    shutil.copyfile(Path(__file__).resolve().parents[2]/'setup/voice_engine.py', engine)
     model = tmp_path / 'Installed models'
-    (model / 'DescriptionTokenizer').mkdir(parents=True)
-    manifest = {'revision': 'pinned', 'assets': []}
-    tokenizer = {'assets': []}
-    save(model / 'manifest.json', manifest)
-    save(model / 'DescriptionTokenizer/manifest.json', tokenizer)
-    save(root / 'approval.json', {'speaker': 'Aman', 'voice_approved': True, 'audio_sha256': {},
-         'voice_identity': {'model': manifest, 'description_tokenizer': tokenizer, 'runtime': {}}})
-    save(root / 'config/voice.template.json', {'speaker': 'Aman', 'approval': 'approval.json',
-         'python': '', 'model_dir': '', 'model_revision': 'pinned', 'runtime': {}})
-    save(root.parent / '.runtime.json', {'schema': 1, 'project': 'contentfactory',
-         'parler_python': sys.executable, 'parler_model': str(model)})
+    model.mkdir()
+    reference = tmp_path/'reference.wav'
+    reference.write_bytes(b'approved reference')
+    save(root/'approval.json', {'speaker':'Aman', 'voice_approved':True,
+         'voice_identity':{'engine':'chatterbox-hindi-v1', 'runtime':{}, 'source_files':[],
+                           'assets':{'files':[]}, 'reference_sha256':sha(reference)}})
+    save(root/'config/voice.template.json', {'speaker':'Aman', 'engine':'chatterbox-hindi-v1', 'approval':'approval.json'})
+    save(root.parent/'.runtime.json', {'schema':1, 'project':'contentfactory',
+         'voice_python':sys.executable, 'chatterbox_model':str(model), 'voice_backend':str(engine), 'voice_reference':str(reference)})
     config, approval = configuration(root, verify=True)
     assert config['python'] == sys.executable
     assert config['model_dir'] == str(model)

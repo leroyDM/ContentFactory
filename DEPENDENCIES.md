@@ -9,8 +9,7 @@ inventory, or `Setup.cmd` to install missing components. See [RESTORE.md](RESTOR
 | Installer | uv 0.13.5 download; compatible existing uv is reused | Yes |
 | Media | FFmpeg/ffprobe 9.0.1, Gyan essentials build with pinned archive SHA-256 | Yes |
 | History application | Local framework + HistoryForge source; Pillow pin in `setup/locks/history.txt` | Python packages only |
-| History narrator | Indic Parler, exact model/tokenizer manifests in `setup/manifests/`; package lock in `setup/locks/parler.txt` | Yes |
-| News narrator | Chatterbox Hindi, approved source/weight hashes in `setup/manifests/chatterbox-approval.json`; lock in `setup/locks/chatterbox.txt` | Yes, in the News repository's setup |
+| Shared narrator (both projects) | Chatterbox Hindi; approved source/weight hashes in `setup/manifests/chatterbox-approval.json`; one environment from `setup/locks/chatterbox.txt` | Yes, installed once and reused by both |
 | Local text models | Ollama; Qwen3:8b. News additionally needs Gemma4:e2b-it-qat | Yes |
 | Artwork | ComfyUI 0.36.0 at a fixed commit; `setup/locks/comfyui.txt`; SD1.5 or optional SDXL | Yes |
 | Fonts | Windows Arial family; read from the actual Windows directory | Provided by Windows |
@@ -20,6 +19,9 @@ inventory, or `Setup.cmd` to install missing components. See [RESTORE.md](RESTOR
 environments. Torch wheels use separate official CUDA indexes per approved
 environment; they are not merged into one conflicting package environment.
 Model manifests include file names, revisions and hashes, not model contents.
+Both projects use one Chatterbox runtime and weight folder. The shared component
+registry is `<install-root>/runtime-components.json`; choose the same install root
+when setting up each clone. Parler is no longer installed or required.
 
 Main-drive defaults use the current user's local application-data folder on the
 Windows drive. Current-drive defaults use `<clone-drive>:\ContentFactoryRuntime`.
@@ -31,7 +33,7 @@ Official references: [uv Python installation](https://docs.astral.sh/uv/guides/i
 [PyTorch wheel versions](https://pytorch.org/get-started/previous-versions/),
 [Ollama Windows distribution](https://docs.ollama.com/windows),
 [NVIDIA CUDA/driver compatibility](https://docs.nvidia.com/cuda/archive/12.8.0/cuda-toolkit-release-notes/index.html),
-[Indic Parler](https://huggingface.co/ai4bharat/indic-parler-tts),
+[Chatterbox Hindi](https://huggingface.co/ResembleAI/Chatterbox-Multilingual-hi),
 [SDXL](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0).
 
 Model licenses and any access terms remain applicable. Setup does not bypass

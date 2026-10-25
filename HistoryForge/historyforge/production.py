@@ -32,11 +32,11 @@ def doctor(root):
     for name in required:
         path = media_tool(root, Path(name).name)
         if not path.is_file() or sha(path) != (expected.get(str(Path(name))) or expected.get(Path(name).name)):
-            raise ValidationError(f'Media asset missing or changed: {name}. Run scripts/setup_media.py.')
+            raise ValidationError(f'Media asset missing or changed: {name}. Run the workspace Setup.cmd.')
     import importlib.util
     if not importlib.util.find_spec('PIL'):
         raise ValidationError('Install HistoryForge with the media extra.')
-    from .parler_voice import configuration
+    from .chatterbox_voice import configuration
     config, approval = configuration(root, verify=True)
     if not windows_font().is_file():
         raise ValidationError('V1 graphics require the Windows Arial font.')
@@ -98,7 +98,7 @@ def _produce_locked(root, pack, name, *, resume=False, refresh_video=False, spee
     identity = {'version':1,'research_digest':digest(pack),'pipeline_version':1}
     settings = {'speed':speed,'visuals_digest':digest(visuals) if visuals else None,'voice':voice}
     if voice == 'Aman':
-        from .parler_voice import configuration_digest
+        from .chatterbox_voice import configuration_digest
         settings['voice_configuration_digest'] = configuration_digest(root)
     if pause_style!='standard':
         settings['pause_style'] = pause_style
@@ -209,7 +209,7 @@ def _produce_locked(root, pack, name, *, resume=False, refresh_video=False, spee
             credits = '# Sources and production\n\n'+script['title']+'\n\n'
             for source in script['sources']:
                 credits += f"- {source['id']}: [{source['title']}]({source['url']}). Accessed {source['accessed']}. {source['locator']} {source['notes']}\n"
-            credits += ('\nNarration: AI4Bharat Indic Parler-TTS (Apache-2.0), approved Aman voice; local GPU inference. Original HistoryForge graphics. FFmpeg GPL build performs encoding.\n'
+            credits += ('\nNarration: Resemble AI Chatterbox Hindi, approved Aman reference; local GPU inference with the official engine watermark retained. Original HistoryForge graphics. FFmpeg GPL build performs encoding.\n'
                         if voice == 'Aman' else f'\nNarration: Kokoro-82M (Apache-2.0), {voice}; kokoro-onnx (MIT); phonemization uses eSpeak NG (GPL-3.0). Original HistoryForge graphics. FFmpeg GPL build performs encoding; no source images, music or museum text are reproduced.\n')
             credits += '\nEnglish cues align within measured Hindi scenes; they are translations, not word-level forced alignment. Historical claims require source review; citation presence alone does not prove them.\n'
             if visuals:

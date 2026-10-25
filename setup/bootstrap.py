@@ -243,6 +243,8 @@ class Installer:
         self.project, self.profile = self.spec["project"], hardware["profile"]
         self.hardware, self.uv, self.check, self.verify = hardware, uv, check, verify
         self.local = read(self.root / ".runtime.json") if (self.root / ".runtime.json").exists() else {}
+        self.registry_path = self.shared / 'runtime-components.json'
+        self.registry = read(self.registry_path) if self.registry_path.is_file() else {}
         self.cf = self.root if self.project == "contentfactory" else self.root.parent / "ContentFactory"
         self.news = self.root if self.project == "news" else self.root.parent / "News - Channel"
         self.rows, self.config = [], {"schema": 1, "project": self.project, "shared_root": str(self.shared),
@@ -256,7 +258,10 @@ class Installer:
         print(f"{status.upper():12} {name}" + (f" -> {path}" if path else ""), flush=True)
 
     def candidates(self, key, *paths):
-        values = ([Path(self.local[key])] if self.local.get(key) else []) + [Path(p) for p in paths]
+        values = ([Path(self.local[key])] if self.local.get(key) else [])
+        if self.registry.get(key):
+            values.append(Path(self.registry[key]))
+        values += [Path(p) for p in paths]
         return list(dict.fromkeys(values))
 
     def env(self, name, key, legacy, *, torch=False):
@@ -358,20 +363,10 @@ class Installer:
             write(folder / "manifest.json", {"version": item["version"], "archive_sha256": item["sha256"],
                   "files": {name: sha(folder / name) for name in ("ffmpeg.exe", "ffprobe.exe")}})
 
-    def parler(self):
-        self.env("parler", "parler_python", self.news / ".venv-parler", torch=True)
-        model = read(self.setup / "manifests/parler.json")
-        tokenizer = read(self.setup / "manifests/description-tokenizer.json")
-        records = []
-        for prefix, manifest in (("", model), ("DescriptionTokenizer/", tokenizer)):
-            for asset in manifest["assets"]:
-                records.append((prefix + asset["file"], {**asset, "url": model_url(manifest["repository"], manifest["revision"], asset["file"]),
-                    'fallback_urls': [model_url(manifest['repository'], 'main', asset['file'])]}))
-        self.files("Indic Parler models", "parler_model", [self.news / "Models/IndicParler", self.shared / "models/IndicParler"], records,
-                   {"manifest.json": model, "DescriptionTokenizer/manifest.json": tokenizer})
-
     def chatterbox(self):
-        self.env("chatterbox", "news_python", self.news / ".venv-chatterbox", torch=True)
+        self.env("chatterbox", "voice_python", self.news / ".venv-chatterbox", torch=True)
+        if self.project == 'news':
+            self.config['news_python'] = self.config['voice_python']
         identity = read(self.setup / "manifests/chatterbox-approval.json")["voice_identity"]
         records = []
         for item in identity["assets"]["files"]:
@@ -384,6 +379,45 @@ class Installer:
                                   for revision in (source['revision'], 'main')]}))
         self.files("Chatterbox voice and source", "chatterbox_model", [self.news / "Models/ChatterboxHindi", self.shared / "models/ChatterboxHindi"], records,
                    {"Runtime/Source.json": source})
+        self.voice_support(identity)
+
+    def voice_support(self, identity):
+        """Both independent checkouts install the same small adapter and reference once."""
+        source = self.setup / 'voice_engine.py'
+        expected = sha(source)
+        targets = [
+            ('voice_backend', source, self.shared / 'voices/aman' / expected / 'voice_engine.py', expected),
+            ('voice_reference', inside(self.root, self.spec.get('voice_reference_asset', 'setup/assets/aman-reference.wav')),
+             self.shared / 'voices/aman/reference.wav', identity['reference_sha256']),
+        ]
+        for key, bundled, target, checksum in targets:
+            if sha(bundled) != checksum:
+                raise RuntimeError('Bundled shared voice asset changed: ' + str(bundled))
+            candidates = (self.candidates(key, self.news / identity['reference'], target)
+                          if key == 'voice_reference' else self.candidates(key, target))
+            chosen = next((path for path in candidates if path.is_file() and sha(path) == checksum), None)
+            self.row(key, 'ready' if chosen else 'missing', chosen or target)
+            if chosen is None:
+                chosen = target
+                if not self.check:
+                    if target.exists():
+                        raise RuntimeError('Shared voice asset differs; refusing to overwrite: ' + str(target))
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(bundled, target)
+            self.config[key] = str(chosen)
+
+    def migrate_voice_config(self):
+        if self.project != 'contentfactory' or self.check:
+            return
+        path = self.root / 'HistoryForge/config/voice.json'
+        if not path.exists():
+            return
+        previous = read(path)
+        if previous.get('model_repository') == 'ai4bharat/indic-parler-tts':
+            backup = self.root / '.setup/retired-parler-voice-config.json'
+            if not backup.exists():
+                write(backup, previous)
+            write(path, read(self.root / 'HistoryForge/config/voice.template.json'))
 
     def app(self):
         if self.project == "contentfactory":
@@ -505,11 +539,9 @@ class Installer:
         self.app()
         self.seed()
         if self.profile != "core":
+            self.chatterbox()
             if self.project == "contentfactory":
-                self.parler()
                 self.comfy()
-            else:
-                self.chatterbox()
             self.ollama()
         else:
             self.row("New narration / AI generation", "unsupported", detail="Core mode preserves approved model quality; GPU generation is unavailable on this profile.")
@@ -522,6 +554,8 @@ class Installer:
             write(runtime_file, self.config)
             try:
                 self.verify_runtime()
+                if self.profile != 'core':
+                    self.migrate_voice_config()
             except Exception:
                 if previous is None:
                     runtime_file.unlink()
@@ -532,6 +566,11 @@ class Installer:
                 if row['status'] == 'missing':
                     row['status'], row['action'] = 'ready', 'installed'
             report["verification"] = "passed"
+            shared_keys = ('base_python', 'ffmpeg_dir', 'ffmpeg_manifest', 'voice_python',
+                           'chatterbox_model', 'voice_backend', 'voice_reference', 'comfy_root',
+                           'comfy_python', 'comfy_models', 'ollama_exe', 'ollama_models_dir')
+            self.registry.update({key: self.config[key] for key in shared_keys if self.config.get(key)})
+            write(self.registry_path, self.registry)
         write(self.root / ".setup/dependency-status.json", report)
         print("\nDependency report: " + str(self.root / ".setup/dependency-status.json"))
         if self.profile == "core":
@@ -546,7 +585,7 @@ class Installer:
         else:
             run([python, "-B", "-c", "import sys; sys.path.insert(0,'src/news'); import news_studio"], cwd=self.root)
         if self.profile != "core":
-            key = "parler_python" if self.project == "contentfactory" else "news_python"
+            key = "voice_python"
             run([self.config[key], "-B", "-c", "import torch; assert torch.cuda.is_available(), 'CUDA unavailable'; x=torch.ones(8,device='cuda'); assert x.sum().item()==8; print(torch.cuda.get_device_name())"], timeout=300)
         print("Installed runtime import/tool checks passed. Review a new full production before publishing.")
 

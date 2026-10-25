@@ -106,7 +106,7 @@ G:\ContentFactory\
     instructions\                Roadmap, setup details, and verification evidence
     Output\                      Production runs and the accepted review player
     scripts\local_runtime.py     Start/status/smoke helper
-    scripts\setup_media.py       Media-tool and voice-asset setup
+    scripts\setup_media.py       Compatibility entry point for workspace Setup.ps1
     Series\                      Preserved historical research; unverified input
     src\                         Legacy research and series APIs
     tests\                       Automated regression tests
@@ -127,7 +127,7 @@ The sibling framework dependency is configured in `pyproject.toml`. Keep `Histor
 | Python 3.12+ and HistoryForge `.venv` | Run the CLI | All project commands |
 | `uv` | Install locked Python dependencies | Initial setup or environment repair |
 | FFmpeg/FFprobe | Encode and inspect video | Production and media QA |
-| Aman / Indic Parler-TTS, approved external Python and model paths in config/voice.json | Synthesize narration on the local GPU | New production |
+| Aman / Chatterbox Hindi, shared News runtime and model paths in ../.runtime.json | Synthesize narration on the local GPU | New production |
 | Pillow and Windows Arial | Draw graphics and text | Production |
 | Ollama with `qwen3:8b` | Generate text/action plans | New model-generated storyboards and smoke tests |
 | ComfyUI and SD1.5 checkpoint | Generate reference images | Image smoke test or separate image workflows |
@@ -147,25 +147,27 @@ Set-Location -LiteralPath 'G:\ContentFactory\HistoryForge'
 
 A working media installation returns JSON containing `"status": "ready"`. This checks the media asset checksums, required Python packages, and Windows Arial. It does not check Ollama or ComfyUI.
 
-The doctor reports `"voice": "Aman"`. The approved reference is `.tools/voices/aman/Hindi_Aman_Voice_Sample.mp3`. `config/voice.json` reuses the installed News model/runtime; no duplicate model download is needed.
+The doctor reports `"voice": "Aman"`. The active approval is
+`assets/voices/chatterbox/Approval.json`; `../.runtime.json` points to the one
+shared News Chatterbox environment, model, adapter and reference WAV.
 
 ### New or missing HistoryForge environment
 
-With Python 3.12+, `uv`, and the sibling framework repository available:
+From the ContentFactory workspace root, run:
 
 ```powershell
-Set-Location -LiteralPath 'G:\ContentFactory\HistoryForge'
-uv --version
-uv sync --extra media --frozen
-& '.\.venv\Scripts\python.exe' '.\scripts\setup_media.py'
-& '.\.venv\Scripts\python.exe' -m historyforge doctor --root .
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Setup.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
 ```
 
-`uv sync` installs the packages from `uv.lock` and creates the project environment if needed. The media setup downloads the pinned FFmpeg tools into `.tools` and checks their hashes. Aman uses the existing approved model and environment at the paths in `config/voice.json`; the setup script does not reinstall retired Kokoro models.
+Setup checks hardware and installs missing application packages, FFmpeg, the
+shared Chatterbox voice, Ollama/Qwen and ComfyUI/artwork on supported hardware.
+Choose the same install drive/root in both projects to share dependencies.
+The old `scripts/setup_media.py` command now delegates to this workspace installer.
+It no longer maintains a second FFmpeg download/install procedure.
 
-These commands do **not** install Ollama, download Qwen, or install ComfyUI. The already installed image stack and its pinned recreation procedure are documented in [LOCAL_RUNTIME.md](instructions/LOCAL_RUNTIME.md). Its SD1.5 checkpoint alone is about 4.27 GB; it is separate from the media setup.
-
-After installation, rendering the supplied example uses local assets. Initial package/model installation needs internet access or a suitable populated local cache.
+Follow [the clone instructions](../INSTRUCTIONS.md) for profiles and prompts.
+After installation, rendering the supplied example uses local assets.
 
 ## 5. Start and use the local AI services
 
@@ -528,10 +530,10 @@ On 2026-09-25, the corrected `start` command and a subsequent runtime `status` b
 
 ## Approved Aman narrator (2026-09-26)
 
-The user approved Aman, consistent moderate pace, modern Hindi throughout, and commas at meaningful clause boundaries. RBI uses the approved spoken spelling from `.tools/voices/aman/Approval.json`. Preserve reviewed script meaning and existing Devanagari pronunciation spellings; Kokoro IPA overrides do not apply to Parler. New complete narration still needs listening review.
+The user approved Aman, consistent moderate pace, modern Hindi throughout, and commas at meaningful clause boundaries. RBI uses the approved spoken spelling from `assets/voices/chatterbox/Approval.json`. Preserve reviewed script meaning and existing Devanagari pronunciation spellings; Kokoro IPA overrides do not apply to Chatterbox. New complete narration still needs listening review.
 
 The model and isolated Python are reused from `G:\News - Channel`; their exact paths and runtime versions are in `config/voice.json`. No network inference or download occurs. If that installation moves, update the explicit paths and rerun doctor. Old Piper/Kokoro model assets are retired; their names remain in the CLI only to resume already-completed runs with unchanged settings. Existing narration and videos are retained. The fresh-setup helper installs FFmpeg and does not reinstall old voices.
 
 ## Shared installations after the 2026-10-25 cleanup
 
-Both projects now use the managed CPython 3.12.13 under `AI-Software-Company/.tools/python` and the FFmpeg 9.0.1 binaries already installed in `HistoryForge/.tools/ffmpeg`. News Studio launches through `.venv-chatterbox`; its environment and HistoryForge's `.venv-parler` voice environment both point to that shared Python base. Their approved model packages remain separate because their pinned versions differ. Keep these locations in place. See the [workspace guide](../README.md) and [cleanup report](../CLEANUP_REPORT.md).
+Both projects now use the managed CPython 3.12.13 under `AI-Software-Company/.tools/python` and the FFmpeg 9.0.1 binaries already installed in `HistoryForge/.tools/ffmpeg`. News Studio launches through `.venv-chatterbox`; the same `.venv-chatterbox` environment and Chatterbox Hindi model now supply narration to HistoryForge. Parler is retired. Keep these locations in place. See the [workspace guide](../README.md) and [cleanup report](../CLEANUP_REPORT.md).

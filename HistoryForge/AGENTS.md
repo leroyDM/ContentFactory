@@ -1,5 +1,14 @@
 # HistoryForge engineering
 
+Latest user request (2026-10-25): consolidate both projects on News Channel's tested
+Chatterbox Hindi Aman voice and remove the retired Parler environment/model.
+Both use voice_python, chatterbox_model, voice_backend and voice_reference from
+the root .runtime.json. setup/voice_engine.py is the common tested implementation;
+setup installs one versioned copy. History approval is
+assets/voices/chatterbox/Approval.json. Preserve all prior production artifacts
+and reference approvals; use a new run name when changing narrator identity.
+This supersedes older Parler-specific path/configuration instructions below.
+
 Latest user request (2026-09-26): use the approved News Aman narrator in HistoryForge.
 Remove old voice models and test samples only; preserve ALL existing narration and
 production/video artifacts. This supersedes older instructions to keep Kokoro as

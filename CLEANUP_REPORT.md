@@ -1,5 +1,55 @@
 # Cleanup and shared installations — 25 October 2026
 
+## Shared News voice consolidation - 2026-10-25
+
+The user selected News Channel's tested Chatterbox Hindi Aman voice for both
+projects. This supersedes earlier instructions below to retain two voice engines.
+
+Removed 43,681 retired/duplicate files (9,168,978,347 bytes,
+approximately 9.17 GB): `.venv-parler`, `Models/IndicParler`,
+the obsolete Parler adapters/download tools, duplicate manual voice requirements,
+Parler setup locks/manifests, and unnecessary new reference copies. Their paths
+were checked against the protected-content manifest before deletion.
+
+Both projects now use `G:\News - Channel\.venv-chatterbox` and
+`G:\News - Channel\Models\ChatterboxHindi`, the same approved reference WAV,
+and one shared inference adapter beneath `G:\ContentFactoryRuntime\voices\aman`.
+The original News seed, voice settings, inference logic, natural-end checks and
+watermark behavior are retained. HistoryForge's scene timing uses the resulting
+24 kHz PCM audio. FFmpeg, base Python and Ollama were already shared.
+
+Setup now registers shared components in `<install-root>/runtime-components.json`.
+Either clone can restore independently; use the same install root when installing
+both. The legacy HistoryForge media setup command delegates to the root installer,
+so it no longer maintains a second FFmpeg installation procedure.
+
+Validation:
+
+- HistoryForge: 122 tests and 16 subtests passed; four optional media cases skipped.
+- Real motion-comic encoding, captions, QA and unchanged-run resume: passed separately.
+- News: 19 tests passed; all readiness checks passed on the GTX 1660 Ti.
+- Shared setup: 15 tests passed, including reuse across renamed clone directories,
+  changed-asset rejection, and migration of old voice configuration.
+- Both real GPU adapters generated valid 3.88-second speech; H.264/AAC encode/decode passed.
+  Their approved identities and synthesis method code match. Outputs from separate
+  model loads are not byte-identical: the existing vendor decoder initializes random
+  noise before the per-utterance seed. That behavior was preserved, not changed.
+- Real bundled reference/adapter assets restored offline into a fresh fixture;
+  a renamed second clone reused the same paths without a download.
+- Full existing-PC setup succeeded for both projects without another model download.
+
+Existing production runs, cached News audio, research and original approvals are
+preserved. Use a new HistoryForge output name for Chatterbox; old Parler productions
+keep their recorded identity. Automated checks do not replace a full listening review.
+
+The remaining application/development and ComfyUI environments have distinct
+requirements. Qwen, Gemma and the image checkpoint serve different functions.
+Installer caches were audited: most large cache files are hard links to installed
+packages, not separately allocated copies. Small historical approvals and references
+remain for existing content; no saved content was deleted to remove a dependency.
+
+Detailed manifests and evidence: `.maintenance/shared-voice-20261025/`.
+
 Scope: `G:\ContentFactory` and `G:\News - Channel`.
 
 Removed **5,536 redundant files containing 1,579,068,080 bytes** (about **1.58 GB**,

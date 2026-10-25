@@ -1,5 +1,37 @@
 # ContentFactory: instructions after cloning
 
+## One shared voice installation
+
+ContentFactory and News Channel now both use **the News Channel-approved Aman
+Chatterbox Hindi voice**, with identical model files, seed and synthesis settings.
+HistoryForge keeps its natural 1.0 pace and measured scene timings; News retains
+its existing video delivery settings. Indic Parler is retired.
+
+On this PC, both `.runtime.json` files point to:
+
+- Voice Python: `G:\News - Channel\.venv-chatterbox\Scripts\python.exe`
+- Voice model: `G:\News - Channel\Models\ChatterboxHindi`
+- Shared adapter: `G:\ContentFactoryRuntime\voices\aman\<version hash>\voice_engine.py`
+- The existing approved News reference WAV, whose hash is verified before synthesis.
+
+On another PC, run `Setup.cmd` in each clone, **one at a time**, selecting the same
+Main/Current drive choice (or the same `-InstallRoot`). The first setup installs
+missing shared components; the second reuses them through
+`<install-root>\runtime-components.json`, even if you renamed the clone folders.
+Either repository can install its own required components without the other clone.
+New installations put the voice environment under `envs/chatterbox` and weights
+under `models/ChatterboxHindi` inside that shared install root.
+
+Update both repositories with `git pull --ff-only`, then rerun each `Setup.cmd`.
+Close and reopen Studio after updating. Do not delete or move the shared locations
+while either project uses them. Run one GPU generation job at a time on this 6 GB GPU.
+
+Existing videos, scripts, research, voice approvals and cached News audio are
+preserved. For new HistoryForge narration, use a **new output name**: old Parler
+runs retain their original voice identity and cannot be resumed with Chatterbox.
+Small reference/installer files bundled in each repository let either clone
+restore independently; multi-gigabyte models and installed packages are kept once.
+
 For Windows users. Updated 25 October 2026.
 
 This is the starting guide for a **new GitHub clone**, including another PC.

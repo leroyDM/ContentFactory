@@ -3,8 +3,8 @@
   "files": [
     {
       "file": ".gitattributes",
-      "bytes": 266,
-      "sha256": "1fdf135a1a30b96522089817f33d1fa166d6bd675d970147b1b753f0aea9b8d4"
+      "bytes": 267,
+      "sha256": "9842d03ee603e42a7d81fdc6c3106a76329019a028c22c23dbe874293ec891b4"
     },
     {
       "file": ".gitignore",
@@ -458,13 +458,13 @@
     },
     {
       "file": "CLEANUP_REPORT.md",
-      "bytes": 6812,
-      "sha256": "d2408310b153b562f1c8f31ad04716adf1b1c6092cf24ff76c95ada1e8b6c0c5"
+      "bytes": 9860,
+      "sha256": "ce32ec6d20688f9f3e08fef4a1793793d62651411d8b5e5bff473c7775b64c3e"
     },
     {
       "file": "DEPENDENCIES.md",
-      "bytes": 2750,
-      "sha256": "8f3f27c28e63d13eebb3632a4bccccb0eb89b8ffe60064e3d0f8c7b3510644f4"
+      "bytes": 2895,
+      "sha256": "3949d5adf0ac8c2e8ddc59154c6aa5e49560a883271f1d59e330d9136631e500"
     },
     {
       "file": "Export-GitHub.ps1",
@@ -478,8 +478,8 @@
     },
     {
       "file": "HistoryForge/AGENTS.md",
-      "bytes": 3487,
-      "sha256": "391fc869833d319886d5141e666268846b5187231324c3db28e0b890e632e55a"
+      "bytes": 4102,
+      "sha256": "1efa96d09acb33455e557ca1770f4f577cf64f55d28b24a524f6e80599d3bcb1"
     },
     {
       "file": "HistoryForge/assets/deccan-illustrated-v2/connections.png",
@@ -537,14 +537,19 @@
       "sha256": "37135d83aab2e42aa6bcbb2449ca6a3a792dfbeaa7d337f341add353fcdeb3dd"
     },
     {
+      "file": "HistoryForge/assets/voices/chatterbox/Approval.json",
+      "bytes": 16126,
+      "sha256": "ae58a8e1819bc63922ee2e546cba67f1e7cc17b678ccd062808fadca65a9b830"
+    },
+    {
       "file": "HistoryForge/config/local-runtime.json",
       "bytes": 542,
       "sha256": "32afc1def05082b33794df1ebd79db5203b6444e28d071230ec11531c5660a1c"
     },
     {
       "file": "HistoryForge/config/voice.template.json",
-      "bytes": 515,
-      "sha256": "81872f031d2e2cee7b22d77d89f19fc99679377ce0c14a932dd309a4783bd0ce"
+      "bytes": 202,
+      "sha256": "3e2460b182055c50e56c063d5b966f6a8b0b4f648f5cfef01e810b63af6999c3"
     },
     {
       "file": "HistoryForge/examples/deccan-draft.json",
@@ -632,6 +637,11 @@
       "sha256": "f6395539ce966a4f062d231a54f595d59b61ad57f6a16b8c798911e905666130"
     },
     {
+      "file": "HistoryForge/historyforge/chatterbox_voice.py",
+      "bytes": 7633,
+      "sha256": "a6a40aca16143f2b96fc95cd6e971c7ec32c5e993323ac0916dcd236dd8cf40d"
+    },
+    {
       "file": "HistoryForge/historyforge/cli.py",
       "bytes": 5220,
       "sha256": "372ae8b45a17c9839d42e3deb241e6cfb3f4539b3dd05faaa38b1b32df896d4e"
@@ -647,14 +657,9 @@
       "sha256": "465bc4ce869fde72b3d2c998a5b1389aebe988d8e8bbe5c038a37af0a178688e"
     },
     {
-      "file": "HistoryForge/historyforge/parler_voice.py",
-      "bytes": 10794,
-      "sha256": "7a0ade04cbb8853a82ab8da3f08c22a4aa8ed38803437d90f948e7300a77263c"
-    },
-    {
       "file": "HistoryForge/historyforge/production.py",
-      "bytes": 20159,
-      "sha256": "b3ec85797cccd2fcfd425ddc74a6ca3c4cf454ecab67a5c3648e3b48f0077879"
+      "bytes": 20205,
+      "sha256": "2fd529046aeeab43a40754f6ffb8f5f37dea850cfb1e132e240079b7efd47ea2"
     },
     {
       "file": "HistoryForge/historyforge/puppet.py",
@@ -678,8 +683,8 @@
     },
     {
       "file": "HistoryForge/historyforge/speech_worker.py",
-      "bytes": 3875,
-      "sha256": "d87e9772d86be1f9a7633522a99e2277b839c06e7a941fd326971ef184ab6faa"
+      "bytes": 3883,
+      "sha256": "431ea9b783342d076b3d8d6471497575285160028dd1f4f27dc525d70c791c4e"
     },
     {
       "file": "HistoryForge/historyforge/storage.py",
@@ -718,8 +723,8 @@
     },
     {
       "file": "HistoryForge/instructions/ROADMAP.md",
-      "bytes": 16055,
-      "sha256": "1b80fdccb1eb4cf63490cd72ce0d2da401f0993c99d2d56ba6e3a38c3258818d"
+      "bytes": 16312,
+      "sha256": "8db39ef24f06798ef912b816484cf4a1c3fc393235af24dba77af984b262934a"
     },
     {
       "file": "HistoryForge/MANIFEST.in",
@@ -783,8 +788,8 @@
     },
     {
       "file": "HistoryForge/README.md",
-      "bytes": 6714,
-      "sha256": "107b57c68b37ea1052d31b5fb257a05f3917e87abeb45aa8e0d4e1ac7cce0c27"
+      "bytes": 6282,
+      "sha256": "e7abbb937821100aec41abb14b4b1edbae6fe416ee007e40b3d1589d6b2f20e3"
     },
     {
       "file": "HistoryForge/scripts/local_runtime.py",
@@ -798,8 +803,8 @@
     },
     {
       "file": "HistoryForge/scripts/setup_media.py",
-      "bytes": 3667,
-      "sha256": "823378563929db89ab7055add6474ce6772e575a41cf769c608f70da703bbcbd"
+      "bytes": 578,
+      "sha256": "aceb79e3c765154e9c435c8225129680cbc63c58ff58ab7a51e459a53a685c06"
     },
     {
       "file": "HistoryForge/scripts/verify.py",
@@ -947,6 +952,11 @@
       "sha256": "72337bc40a85e46fcf838d79288dcbac30ab90adcdd3bfa5cb853d8dc1f8100a"
     },
     {
+      "file": "HistoryForge/tests/test_chatterbox_voice.py",
+      "bytes": 4715,
+      "sha256": "a7c660ebb4210e502c84672779dbe1d5a8c1b176eb11caeebf28bd7d9214de87"
+    },
+    {
       "file": "HistoryForge/tests/test_comic.py",
       "bytes": 2054,
       "sha256": "6d391da6b1a63179d02bd0bf04b236d0a5d77ef47bd965a24c4f09cb3273699c"
@@ -967,11 +977,6 @@
       "sha256": "d42fd2a93071f28465a44a6038e9a67a8f827534a2c214008d9aea9c637b778f"
     },
     {
-      "file": "HistoryForge/tests/test_parler_voice.py",
-      "bytes": 4312,
-      "sha256": "33603be22b02d2b6f488efcb3b281fc617d901d567bf40be6818ddfe61b1a887"
-    },
-    {
       "file": "HistoryForge/tests/test_pauses.py",
       "bytes": 3939,
       "sha256": "049eaefee8f56e75af94d7e91f78091cec3a5a321bb8ebf56440f335f304ac41"
@@ -988,8 +993,8 @@
     },
     {
       "file": "HistoryForge/tests/test_runtime_paths.py",
-      "bytes": 2640,
-      "sha256": "4f5915b7e926b2e048c851c504fd8e2ef0ee4ffe688667b1bb47136ab1e950b9"
+      "bytes": 2752,
+      "sha256": "b6c3b73c99d64d58d8c3257d83ad148364ea9ee26c8bec8d41d244bd4f559df9"
     },
     {
       "file": "HistoryForge/tests/test_slugs.py",
@@ -1003,8 +1008,8 @@
     },
     {
       "file": "HistoryForge/USAGE.md",
-      "bytes": 34873,
-      "sha256": "d9b047c9c6a620aa0f45dc65bd4284238c9ae3b8499f4865d89c466cabe5a1cf"
+      "bytes": 34463,
+      "sha256": "ead408089257c789f7a2d2db60091a297903fe5e2c8544479d8cac2a49832a99"
     },
     {
       "file": "HistoryForge/uv.lock",
@@ -1013,33 +1018,33 @@
     },
     {
       "file": "INSTRUCTIONS.md",
-      "bytes": 18067,
-      "sha256": "26bea4a2f17f3503397c5d19ac4b416ed729a5ddf9ab3c40c5860364c33e73de"
+      "bytes": 19945,
+      "sha256": "b518c6c93cedf0aacec484aff5e0d5a14da9c49329be38e308d0b332ef6557c0"
     },
     {
       "file": "README.md",
-      "bytes": 3855,
-      "sha256": "77a2ca5a958cb57492afa9c968e6b585d13048d9fff4d9f85478a1ba74c4e857"
+      "bytes": 3820,
+      "sha256": "06722664fd63974d55777f5ed0325179bca27a5d14cbb90ed2c7b13562902f68"
     },
     {
       "file": "RESTORE.md",
-      "bytes": 7407,
-      "sha256": "4473da18bc031fbca0fbd7030bb040ba7d4c173efedffd1bf71df6bcb4d8dc48"
+      "bytes": 9285,
+      "sha256": "e8499f694ca7ef8524dafd7a1a174cceca06f9d65c23327089e2acd4ffcfff23"
     },
     {
       "file": "setup/bootstrap.py",
-      "bytes": 33903,
-      "sha256": "19a6cb1cb19802501778b3703d2ad3b08a05e75bd007c85631c9d9e3aff1d17c"
+      "bytes": 35952,
+      "sha256": "4d4c8496502ea97b3e120179172813d2fa12f7ca66dc1b4d7f83cfe35699459e"
     },
     {
       "file": "setup/dependencies.json",
-      "bytes": 2558,
-      "sha256": "f30e285d224023d101d373ff3574974cfee90ab29e8f8455acb74ab953e6a725"
+      "bytes": 2319,
+      "sha256": "f6352121841e0f7398f7b2a6ac64f8469e09fdd15a65d2ffc697ed8425419759"
     },
     {
       "file": "setup/export_github.py",
-      "bytes": 5013,
-      "sha256": "a399182c3dbdf58b429fb2b77eb64d6968582dd467d542a82546eb7816d11819"
+      "bytes": 4956,
+      "sha256": "bc4a27bdce40e25f6f841cc32494ed3f27d690d5fa3cfd6e3270d7044db6868e"
     },
     {
       "file": "setup/locks/chatterbox.txt",
@@ -1062,24 +1067,9 @@
       "sha256": "09ad905eeca59dd75f2845c9c602ed33b7f67e6afbece5747528805bf4156090"
     },
     {
-      "file": "setup/locks/parler.txt",
-      "bytes": 1834,
-      "sha256": "7e872b20cf695936e3b541f3e7b590c085cd2796333178186b911a9666f59ed6"
-    },
-    {
       "file": "setup/manifests/chatterbox-approval.json",
       "bytes": 15960,
       "sha256": "7e52daf9705a52c53a49b9d86c6e4309429582d82132f99413c1aceb426c9006"
-    },
-    {
-      "file": "setup/manifests/description-tokenizer.json",
-      "bytes": 760,
-      "sha256": "5f62e09ef671043064d524d6bfbfc866668a13e60bebc9a282e9331bbab2bb91"
-    },
-    {
-      "file": "setup/manifests/parler.json",
-      "bytes": 1924,
-      "sha256": "80b8d3326ee92dd1ea2d171c51e506844a710a88bbf3c7c5403c1a6da63f7384"
     },
     {
       "file": "setup/System.ps1",
@@ -1093,8 +1083,13 @@
     },
     {
       "file": "setup/test_bootstrap.py",
-      "bytes": 6691,
-      "sha256": "95482dee27e52ac6aebb281952d4f9801c6aa42a4abd4bcb7339146e0f29dc16"
+      "bytes": 10736,
+      "sha256": "ebd915831428053688ce88193a645415e315aad8bc261f54645d028d91e99b1a"
+    },
+    {
+      "file": "setup/voice_engine.py",
+      "bytes": 4410,
+      "sha256": "d84acf39b148460a220b43acd3cdebe8ca0fff22621297b3439397f53dcf0265"
     },
     {
       "file": "Setup.cmd",

@@ -45,14 +45,13 @@ The virtual environments hold different packages. Keep them:
 - `HistoryForge\.venv`: HistoryForge application and media packages.
 - `AI-Software-Company\.venv`: framework and development packages.
 - `AI\ComfyUI\.venv`: local image generation.
-- `G:\News - Channel\.venv-chatterbox`: News Studio and its approved News voice.
-- `G:\News - Channel\.venv-parler`: the approved HistoryForge Aman narrator.
+- `G:\News - Channel\.venv-chatterbox`: News Studio and the shared Aman narrator used by both projects.
 
-The two voice environments use different models and incompatible pinned package
-versions. They share the Python installation, while retaining their approved
-voice behavior. The installed Python under the Windows user profile is not needed
-by these project launchers; it was not uninstalled because other applications may
-use it.
+Both projects now use the News-approved Chatterbox Hindi model at
+`G:\News - Channel\Models\ChatterboxHindi`. Parler is retired. The application
+and ComfyUI environments still serve different package requirements. See
+[INSTRUCTIONS.md](INSTRUCTIONS.md#one-shared-voice-installation) for sharing the
+installation after cloning or restoring Windows.
 
 ## Check the projects
 

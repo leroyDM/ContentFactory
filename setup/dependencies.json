@@ -18,11 +18,6 @@
     "sha256": "bda4a493ba8a7c24d57263cd843cd68cee84f44aed4299eeed532acad7eda12a"
   },
   "torch": {
-    "parler": {
-      "torch": "2.5.1",
-      "torchaudio": "2.5.1",
-      "cuda": "cu121"
-    },
     "chatterbox": {
       "torch": "2.8.0",
       "torchaudio": "2.8.0",
@@ -35,16 +30,7 @@
       "cuda": "cu126"
     }
   },
-  "source_packages": {
-    "parler-tts": {
-      "version": "0.2.2",
-      "commit": "d108732cd57788ec86bc857d99a6cabd66663d68"
-    },
-    "descript-audiotools": {
-      "version": "0.7.4",
-      "commit": "348ebf2034ce24e2a91a553e3171cb00c0c71678"
-    }
-  },
+  "source_packages": {},
   "comfyui": {
     "version": "0.36.0",
     "commit": "ee71d5c4993f29086b27fde1629a945ae48425bf",
@@ -68,7 +54,7 @@
     "uv package installer",
     "FFmpeg and ffprobe",
     "HistoryForge and framework",
-    "Indic Parler voice",
+    "Chatterbox Hindi voice",
     "Ollama and Qwen3:8b",
     "ComfyUI and SD1.5 artwork"
   ],
@@ -78,5 +64,6 @@
     "file": "sd_xl_base_1.0.safetensors",
     "bytes": 6938078334,
     "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
-  }
+  },
+  "voice_reference_asset": "HistoryForge/assets/voices/aman/Hindi_Aman_Voice_Sample.wav"
 }

@@ -28,7 +28,7 @@ def allowed_files(root, project):
                    'HistoryForge/assets', 'HistoryForge/config', 'HistoryForge/USAGE.md']
     else:
         common += ['src', 'tests', 'tools', 'Docs', 'assets', 'Start-NewsStudio.ps1', 'Open News Studio.vbs',
-                   'requirements.txt', 'requirements-news-voice.txt', 'requirements-voice.txt', 'Export-GitHub.ps1']
+                   'requirements.txt', 'Export-GitHub.ps1']
     files = set()
     for relative in common:
         path = root / relative

@@ -1,5 +1,7 @@
 # HistoryForge V1 completion roadmap
 
+Current runtime update (2026-10-25): the user selected the tested News Chatterbox voice for both projects. Parler is retired; earlier instructions to retain both engines below are historical. Shared setup and paths are documented in ../../INSTRUCTIONS.md.
+
 ## Portable restore kit - 2026-10-25
 
 Added root Setup.cmd / Setup.ps1, Check-System.ps1, RESTORE.md and a pinned

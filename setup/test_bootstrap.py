@@ -14,6 +14,70 @@ spec.loader.exec_module(b)
 
 
 class RestoreTests(unittest.TestCase):
+    def test_legacy_voice_config_is_backed_up_and_migrated_without_touching_output(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)/'project'
+            b.write(root/'setup/dependencies.json', {'project':'contentfactory'})
+            old = {'speaker':'Aman', 'model_repository':'ai4bharat/indic-parler-tts', 'note':'preserve this'}
+            template = {'speaker':'Aman', 'engine':'chatterbox-hindi-v1'}
+            b.write(root/'HistoryForge/config/voice.json', old)
+            b.write(root/'HistoryForge/config/voice.template.json', template)
+            b.write(root/'HistoryForge/Output/saved-production.json', {'immutable':True})
+            obj = b.Installer(root, Path(folder)/'shared', {'profile':'standard'}, 'unused')
+            obj.migrate_voice_config()
+            obj.migrate_voice_config()
+            self.assertEqual(b.read(root/'.setup/retired-parler-voice-config.json'), old)
+            self.assertEqual(b.read(root/'HistoryForge/config/voice.json'), template)
+            self.assertEqual(b.read(root/'HistoryForge/Output/saved-production.json'), {'immutable':True})
+
+    def test_second_checkout_reuses_registered_shared_install_with_any_folder_name(self):
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder)
+            shared, first, second = base/'runtime', base/'history-copy', base/'news-copy'
+            for root, project in ((first, 'contentfactory'), (second, 'news')):
+                b.write(root/'setup/dependencies.json', {'project':project})
+            paths = {'voice_python':str(shared/'envs/chatterbox/Scripts/python.exe'),
+                     'chatterbox_model':str(shared/'models/ChatterboxHindi')}
+            b.write(shared/'runtime-components.json', paths)
+            for root in (first, second):
+                obj = b.Installer(root, shared, {'profile':'standard'}, 'unused', check=True)
+                for key, value in paths.items():
+                    self.assertEqual(obj.candidates(key, root/'unused')[0], Path(value))
+
+    def test_voice_support_is_shared_idempotent_and_never_overwrites_changed_reference(self):
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder)
+            shared = base/'runtime'
+            identity = {'reference':'Data/reference.wav'}
+            for project in ('contentfactory', 'news'):
+                root = base/project
+                b.write(root/'setup/dependencies.json', {'project':project})
+                (root/'setup/assets').mkdir()
+                (root/'setup/voice_engine.py').write_text('# engine\n')
+                reference = root/'setup/assets/aman-reference.wav'
+                reference.write_bytes(b'approved reference')
+                identity['reference_sha256'] = b.sha(reference)
+                if project == 'news':
+                    # Seeded News content must not override the first clone's shared reference.
+                    (root/'Data').mkdir()
+                    (root/'Data/reference.wav').write_bytes(b'approved reference')
+                obj = b.Installer(root, shared, {'profile':'standard'}, 'unused')
+                obj.voice_support(identity)
+                if project == 'contentfactory':
+                    first = obj.config.copy()
+                    b.write(shared/'runtime-components.json', first)
+                    stamps = {k:Path(first[k]).stat().st_mtime_ns for k in ('voice_reference','voice_backend')}
+                else:
+                    for key, stamp in stamps.items():
+                        self.assertEqual(obj.config[key], first[key])
+                        self.assertEqual(Path(obj.config[key]).stat().st_mtime_ns, stamp)
+            target = Path(obj.config['voice_reference'])
+            target.write_bytes(b'changed')
+            (root/'Data/reference.wav').unlink()
+            with self.assertRaisesRegex(RuntimeError, 'refusing to overwrite'):
+                obj.voice_support(identity)
+            self.assertEqual(target.read_bytes(), b'changed')
+
     def test_verified_download_is_a_network_free_noop(self):
         with tempfile.TemporaryDirectory() as folder:
             file = Path(folder) / 'model.bin'
