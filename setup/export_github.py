@@ -15,7 +15,7 @@ SECRET = re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,
 
 
 def allowed_files(root, project):
-    common = ['setup', 'README.md' if project == 'contentfactory' else 'ReadMe.md', 'RESTORE.md', 'DEPENDENCIES.md',
+    common = ['setup', 'README.md' if project == 'contentfactory' else 'ReadMe.md', 'RESTORE.md', 'DEPENDENCIES.md', 'INSTRUCTIONS.md',
               'Setup.ps1', 'Setup.cmd', 'Check-System.ps1', '.gitignore', '.gitattributes']
     if project == 'contentfactory':
         common += ['Start-HistoryForge.ps1', 'Start-LocalAI.ps1', 'Export-GitHub.ps1', 'CLEANUP_REPORT.md']

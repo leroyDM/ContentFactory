@@ -1,29 +1,13 @@
 # ContentFactory workspace
 
+**After cloning:** follow [INSTRUCTIONS.md](INSTRUCTIONS.md) for setup, content creation, updates and the other-PC test checklist.
+
 The two active content projects are **HistoryForge** and **News Studio**.
 
 **New PC or Windows reset:** start with [RESTORE.md](RESTORE.md), or double-click
 `Setup.cmd`. It checks the PC, asks where to install missing dependencies, and
 reuses compatible existing installations. [DEPENDENCIES.md](DEPENDENCIES.md)
 lists the packages, tools and model manifests. Machine paths are kept out of Git.
-
-After setup, open PowerShell in this folder and run:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-LocalAI.ps1
-```
-
-Then follow [HistoryForge's content and production guide](HistoryForge/USAGE.md).
-News Studio has its own [repository](https://github.com/leroyDM/News-Channel): run
-its `Setup.cmd`, then double-click `Open News Studio.vbs` in that cloned folder.
-Your saved videos and private working data need a separate backup before a reset.
-
-## Original local installation
-
-The paths below describe the original PC before portable setup. New clones use
-the paths saved in `.runtime.json` and the launchers above; they do not need a
-`G:` drive or copies of the old virtual environments.
 
 After setup, open PowerShell in this folder and run:
 

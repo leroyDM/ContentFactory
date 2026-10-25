@@ -783,8 +783,8 @@
     },
     {
       "file": "HistoryForge/README.md",
-      "bytes": 6537,
-      "sha256": "1b6c17958f9a36a5d49cc53efc052803dd6823aff625955bdfdb797fc47bce41"
+      "bytes": 6714,
+      "sha256": "107b57c68b37ea1052d31b5fb257a05f3917e87abeb45aa8e0d4e1ac7cce0c27"
     },
     {
       "file": "HistoryForge/scripts/local_runtime.py",
@@ -1003,8 +1003,8 @@
     },
     {
       "file": "HistoryForge/USAGE.md",
-      "bytes": 34696,
-      "sha256": "fd496ea2abe48b0d97f6bfd59060630e0cc2d254d4360fb30256d6106fb56052"
+      "bytes": 34873,
+      "sha256": "d9b047c9c6a620aa0f45dc65bd4284238c9ae3b8499f4865d89c466cabe5a1cf"
     },
     {
       "file": "HistoryForge/uv.lock",
@@ -1012,14 +1012,19 @@
       "sha256": "188bb91e4d738dba2b31c4a35e9755406daf671f2ba353ca1d3d9063c2d446ee"
     },
     {
+      "file": "INSTRUCTIONS.md",
+      "bytes": 18067,
+      "sha256": "26bea4a2f17f3503397c5d19ac4b416ed729a5ddf9ab3c40c5860364c33e73de"
+    },
+    {
       "file": "README.md",
-      "bytes": 4535,
-      "sha256": "200788a0489065459aaf114ce87b6f6e745e9ea51e6c51f2432b8c71acf8cdfb"
+      "bytes": 3855,
+      "sha256": "77a2ca5a958cb57492afa9c968e6b585d13048d9fff4d9f85478a1ba74c4e857"
     },
     {
       "file": "RESTORE.md",
-      "bytes": 7275,
-      "sha256": "392fec907d3d6697c16ab7e6df4471166a392bde01978658930f83eb5aba30a2"
+      "bytes": 7407,
+      "sha256": "4473da18bc031fbca0fbd7030bb040ba7d4c173efedffd1bf71df6bcb4d8dc48"
     },
     {
       "file": "setup/bootstrap.py",
@@ -1033,8 +1038,8 @@
     },
     {
       "file": "setup/export_github.py",
-      "bytes": 4994,
-      "sha256": "75b48a9f6623b05256870569bee92e1a076c999bf36a031a6882d3da15f47218"
+      "bytes": 5013,
+      "sha256": "a399182c3dbdf58b429fb2b77eb64d6968582dd467d542a82546eb7816d11819"
     },
     {
       "file": "setup/locks/chatterbox.txt",

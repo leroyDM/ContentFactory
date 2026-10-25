@@ -1,5 +1,7 @@
 # Restore on a new Windows PC
 
+**After cloning:** follow [INSTRUCTIONS.md](INSTRUCTIONS.md) for setup, content creation, updates and the other-PC test checklist.
+
 This repository contains the applications, their required small voice/art assets,
 configuration templates and setup instructions. Python, virtual environments,
 FFmpeg, Ollama, ComfyUI and model weights are downloaded separately.

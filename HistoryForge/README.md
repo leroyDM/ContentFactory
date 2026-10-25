@@ -1,5 +1,7 @@
 # HistoryForge - start here
 
+**Fresh GitHub clone:** use [the post-clone instructions](../INSTRUCTIONS.md) for portable commands, updates and testing. The older local paths below describe the original PC.
+
 New PC or Windows reset? Start with [the restore guide](../RESTORE.md) and run
 `Setup.cmd` in the ContentFactory root. It installs missing dependencies and saves
 this PC's paths; use `Start-HistoryForge.ps1` afterwards.
