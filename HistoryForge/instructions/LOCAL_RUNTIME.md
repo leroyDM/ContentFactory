@@ -9,17 +9,17 @@ This setup alone does not implement the topic-to-video coordinator in
 **Verified:** the live Qwen-to-image test passed on 2026-09-20. Qwen took
 34.937 seconds; the first image took 273.438 seconds including checkpoint loading
 (20 sampling steps took about 27 seconds). These are one-run measurements, not
-a throughput promise. The inspected [reference image](evidence/local-qwen-setup/smoke/reference.png)
+a throughput promise. The inspected `HistoryForge/instructions/evidence/local-qwen-setup/smoke/reference.png` (local audit files)
 is an interpretive illustrated landscape. It does not clearly depict every
 requested element (notably the fort and river); production scene alignment and
 quality gating remain necessary. Setup verification passes 114 tests and 16
 subtests, with four optional media tests skipped; the existing V6 separately
-passes all 11 media checks. See [verification record](evidence/local-qwen-setup/VERIFICATION.md).
+passes all 11 media checks. See `HistoryForge/instructions/evidence/local-qwen-setup/VERIFICATION.md` (local audit files).
 
 ## Run from HistoryForge
 
 Use **PowerShell**. For the complete operator workflow, see the
-[usage guide](../USAGE.md).
+[usage guide](../../Docs/Reference/HISTORYFORGE.md).
 
 ```powershell
 Set-Location -LiteralPath 'G:\ContentFactory\HistoryForge'
@@ -35,7 +35,7 @@ The optional smoke test generates a new reference image:
 
 `local_runtime.py` is one filename, not `local\_runtime.py`. If PowerShell says
 the command is not recognized, check the current folder and executable path
-using the [startup troubleshooting steps](../USAGE.md#1-fix-the-startup-command).
+using the [startup troubleshooting steps](../../Docs/Reference/HISTORYFORGE.md#1-fix-the-startup-command).
 Activation of `.venv` is unnecessary when using its executable directly.
 
 `start` reuses running services or launches hidden local processes. It verifies

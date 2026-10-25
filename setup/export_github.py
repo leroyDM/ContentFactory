@@ -15,19 +15,19 @@ SECRET = re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,
 
 
 def allowed_files(root, project):
-    common = ['setup', 'README.md' if project == 'contentfactory' else 'ReadMe.md', 'RESTORE.md', 'DEPENDENCIES.md', 'INSTRUCTIONS.md',
+    common = ['setup', 'README.md' if project == 'contentfactory' else 'ReadMe.md', 'Docs',
               'Setup.ps1', 'Setup.cmd', 'Check-System.ps1', '.gitignore', '.gitattributes']
     if project == 'contentfactory':
-        common += ['Start-HistoryForge.ps1', 'Start-LocalAI.ps1', 'Export-GitHub.ps1', 'CLEANUP_REPORT.md']
+        common += ['Start-HistoryForge.ps1', 'Start-LocalAI.ps1', 'Export-GitHub.ps1']
         for folder in ['AI-Software-Company', 'HistoryForge']:
             for name in ['src', 'tests', 'scripts', 'examples', 'instructions', 'AGENTS.md', 'README.md',
                          'pyproject.toml', 'uv.lock', '.gitignore', '.gitattributes', '.python-version',
                          'MANIFEST.in', 'ENGINEER_BOOTSTRAP.md', 'company.toml', '.ai-company.json']:
                 common.append(folder + '/' + name)
         common += ['HistoryForge/historyforge', 'HistoryForge/Prompts', 'HistoryForge/Series',
-                   'HistoryForge/assets', 'HistoryForge/config', 'HistoryForge/USAGE.md']
+                   'HistoryForge/assets', 'HistoryForge/config']
     else:
-        common += ['src', 'tests', 'tools', 'Docs', 'assets', 'Start-NewsStudio.ps1', 'Open News Studio.vbs',
+        common += ['src', 'tests', 'tools', 'assets', 'Start-NewsStudio.ps1', 'Open News Studio.vbs',
                    'requirements.txt', 'Export-GitHub.ps1']
     files = set()
     for relative in common:

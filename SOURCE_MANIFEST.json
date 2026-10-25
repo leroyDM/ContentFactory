@@ -457,14 +457,54 @@
       "sha256": "be64967b4eb78b6988c13c836c23e4d206e0f9c0ba71d9d04324bd176c765dab"
     },
     {
-      "file": "CLEANUP_REPORT.md",
-      "bytes": 9860,
-      "sha256": "ce32ec6d20688f9f3e08fef4a1793793d62651411d8b5e5bff473c7775b64c3e"
+      "file": "Docs/01-SETUP.md",
+      "bytes": 6526,
+      "sha256": "ed3f29e4d0672b7eb7e37820fd3a1d4a23d58ba181a3d7d187284167f9917ae7"
     },
     {
-      "file": "DEPENDENCIES.md",
-      "bytes": 2895,
-      "sha256": "3949d5adf0ac8c2e8ddc59154c6aa5e49560a883271f1d59e330d9136631e500"
+      "file": "Docs/02-CREATE-CONTENT.md",
+      "bytes": 6943,
+      "sha256": "6ec6d03059e541c894397293f523973489d3aba5e7c29e3d93889b1ab4aa70b0"
+    },
+    {
+      "file": "Docs/03-UPDATES-AND-BACKUPS.md",
+      "bytes": 2774,
+      "sha256": "3540aa5e1610d5210082ab9ec4f253c24e4ef6b848edb316c498d798d231fab2"
+    },
+    {
+      "file": "Docs/04-TROUBLESHOOTING.md",
+      "bytes": 3032,
+      "sha256": "17aa9302730a122dfb24c7bba4a0bfaa54978dbd93a5f717db2aefcb8847d1d2"
+    },
+    {
+      "file": "Docs/Engineering/CLEANUP_REPORT.md",
+      "bytes": 9999,
+      "sha256": "3143ff9f06018429890f935ec345c1fe24e649ffa0a925b041f3b267629b86d6"
+    },
+    {
+      "file": "Docs/Engineering/README.md",
+      "bytes": 1321,
+      "sha256": "f4563e834c356fcf1f69c403e0cca31cfea16ab0d23aac87d4794c851da5c3ec"
+    },
+    {
+      "file": "Docs/README.md",
+      "bytes": 1990,
+      "sha256": "896cfd8180fae285990fb5d43b9ef6bf92296f66895cd50892be807c2119c3ee"
+    },
+    {
+      "file": "Docs/Reference/DEPENDENCIES.md",
+      "bytes": 3098,
+      "sha256": "c99c4f16b9367cc125f92709562f72eef16bfec4c3873c7550f80c8b3cb4010c"
+    },
+    {
+      "file": "Docs/Reference/HISTORYFORGE.md",
+      "bytes": 34106,
+      "sha256": "6305f404f7fb962fb4fdae581d32b451ee047f79d74095e8b1844c3e6528b9c9"
+    },
+    {
+      "file": "Docs/Reference/INSTALLATION.md",
+      "bytes": 7006,
+      "sha256": "112972c8498a59c5c343f5704203f6b37564a2ce782a8233b219fecaff2ddceb"
     },
     {
       "file": "Export-GitHub.ps1",
@@ -713,8 +753,8 @@
     },
     {
       "file": "HistoryForge/instructions/LOCAL_RUNTIME.md",
-      "bytes": 6478,
-      "sha256": "502b2ec0478a01757c5b2741211cbcf44fd71b00f9ed20f58bb91138fa1d7191"
+      "bytes": 6582,
+      "sha256": "6ddef1c393818f56ba7d7a2f966b9d0864c0c4f97c65b923ca4cc98ec15042ca"
     },
     {
       "file": "HistoryForge/instructions/MEDIA_ATTRIBUTION.md",
@@ -723,8 +763,8 @@
     },
     {
       "file": "HistoryForge/instructions/ROADMAP.md",
-      "bytes": 16312,
-      "sha256": "8db39ef24f06798ef912b816484cf4a1c3fc393235af24dba77af984b262934a"
+      "bytes": 16428,
+      "sha256": "4533dc36f19d6a5a490a0ddc354a806a5d2d24e3788b25f830d1f90d981cb7c1"
     },
     {
       "file": "HistoryForge/MANIFEST.in",
@@ -788,8 +828,8 @@
     },
     {
       "file": "HistoryForge/README.md",
-      "bytes": 6282,
-      "sha256": "e7abbb937821100aec41abb14b4b1edbae6fe416ee007e40b3d1589d6b2f20e3"
+      "bytes": 567,
+      "sha256": "416f58b61369ece9ef07af861790a1e5285b67908e2fae56c1dd2786d4b66b63"
     },
     {
       "file": "HistoryForge/scripts/local_runtime.py",
@@ -1007,29 +1047,14 @@
       "sha256": "0720789775aa5640ce0e2e7848324d68a63dd6babb9b69ee945254d06ef87358"
     },
     {
-      "file": "HistoryForge/USAGE.md",
-      "bytes": 34463,
-      "sha256": "ead408089257c789f7a2d2db60091a297903fe5e2c8544479d8cac2a49832a99"
-    },
-    {
       "file": "HistoryForge/uv.lock",
       "bytes": 64685,
       "sha256": "188bb91e4d738dba2b31c4a35e9755406daf671f2ba353ca1d3d9063c2d446ee"
     },
     {
-      "file": "INSTRUCTIONS.md",
-      "bytes": 19945,
-      "sha256": "b518c6c93cedf0aacec484aff5e0d5a14da9c49329be38e308d0b332ef6557c0"
-    },
-    {
       "file": "README.md",
-      "bytes": 3820,
-      "sha256": "06722664fd63974d55777f5ed0325179bca27a5d14cbb90ed2c7b13562902f68"
-    },
-    {
-      "file": "RESTORE.md",
-      "bytes": 9285,
-      "sha256": "e8499f694ca7ef8524dafd7a1a174cceca06f9d65c23327089e2acd4ffcfff23"
+      "bytes": 881,
+      "sha256": "09b1eba26615847f3dc0382a309130806b7118816e59b28022b396ffe13109df"
     },
     {
       "file": "setup/bootstrap.py",
@@ -1043,8 +1068,8 @@
     },
     {
       "file": "setup/export_github.py",
-      "bytes": 4956,
-      "sha256": "bc4a27bdce40e25f6f841cc32494ed3f27d690d5fa3cfd6e3270d7044db6868e"
+      "bytes": 4858,
+      "sha256": "3ac01c14559c0f80eb80efeb73be7d5b6a54583e979d1e868444d7009d9ab926"
     },
     {
       "file": "setup/locks/chatterbox.txt",

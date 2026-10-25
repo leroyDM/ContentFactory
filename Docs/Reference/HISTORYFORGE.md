@@ -1,17 +1,11 @@
-# HistoryForge usage guide
+# HistoryForge command and content reference
 
-**Fresh GitHub clone:** use [the post-clone instructions](../INSTRUCTIONS.md) for portable commands, updates and testing. The older local paths below describe the original PC.
+[All instructions](../README.md)
 
-New PC or Windows reset? Start with [the restore guide](../RESTORE.md) and run
-`Setup.cmd` in the ContentFactory root. It installs missing dependencies and saves
-this PC's paths; use `Start-HistoryForge.ps1` afterwards.
-
-**New here? Start with the [simple walkthrough in README.md](README.md).**
-This page is the detailed reference for additional options and troubleshooting.
-
-Checked against this checkout on 2026-09-25. These commands are for **Windows PowerShell**.
-
-HistoryForge turns reviewed bilingual research and prepared visuals into a local documentary with Hindi/Hinglish narration, English subtitles, and production QA. The accepted example is the approximately 60-second V6 film, **India Before Shivaji: The Deccan**.
+For everyday use, follow [Create Content](../02-CREATE-CONTENT.md).
+This reference includes additional visual modes, research schemas and original-PC
+examples. Its HistoryForge-local commands run inside `HistoryForge`; use the root
+launchers in the numbered guides when working from the ContentFactory folder.
 
 ## Contents
 
@@ -86,7 +80,7 @@ All remaining command blocks assume PowerShell with `HistoryForge` as the curren
 | Local image generation check | Run a fixed Qwen-to-ComfyUI smoke workflow that creates one reference image. |
 | Recovery and QA | Resume compatible runs and check media, timing, and tracked artifact hashes. |
 
-**A single topic-to-finished-video command is not implemented yet.** The proposed `historyforge auto --topic ...` command in the [automation plan](instructions/AUTOMATION_PLAN.md) is a future interface. Starting the local services does not research a topic, write an entire episode, generate production-ready artwork manifests, or create a video.
+**A single topic-to-finished-video command is not implemented yet.** The proposed `historyforge auto --topic ...` command in the [automation plan](../../HistoryForge/instructions/AUTOMATION_PLAN.md) is a future interface. Starting the local services does not research a topic, write an entire episode, generate production-ready artwork manifests, or create a video.
 
 The standalone image smoke test exists, but `produce` does not automatically call it. The accepted V6 artwork is already supplied in the repository. New-topic source gathering, script preparation, artwork selection, and editorial review still require separate work.
 
@@ -96,6 +90,7 @@ HistoryForge's operator interface is a CLI. ComfyUI provides a separate image-wo
 
 ```text
 G:\ContentFactory\
+  Docs\                         All user guides and reference pages
   HistoryForge\                  Documentary project; run the commands here
     .venv\                       Python environment for HistoryForge
     .tools\                      FFmpeg, approved Aman references, and runtime logs
@@ -110,8 +105,7 @@ G:\ContentFactory\
     Series\                      Preserved historical research; unverified input
     src\                         Legacy research and series APIs
     tests\                       Automated regression tests
-    README.md                    Project overview
-    USAGE.md                     This operator guide
+    README.md                    Link to the central Docs folder
   AI-Software-Company\           Required sibling Python project
   AI\ComfyUI\
     app\                         ComfyUI application
@@ -120,7 +114,7 @@ G:\ContentFactory\
     output\                      ComfyUI-generated images
 ```
 
-The sibling framework dependency is configured in `pyproject.toml`. Keep `HistoryForge` and `AI-Software-Company` beside one another when recreating the layout. The runtime helper also expects ComfyUI under `..\AI\ComfyUI`.
+The sibling framework dependency is configured in `pyproject.toml`. Keep `HistoryForge` and `AI-Software-Company` beside one another when recreating the layout. The runtime helper reads shared installation paths from the workspace `.runtime.json`; `..\AI\ComfyUI` is the original-PC fallback.
 
 | Component | Purpose | When needed |
 | --- | --- | --- |
@@ -166,7 +160,7 @@ Choose the same install drive/root in both projects to share dependencies.
 The old `scripts/setup_media.py` command now delegates to this workspace installer.
 It no longer maintains a second FFmpeg download/install procedure.
 
-Follow [the clone instructions](../INSTRUCTIONS.md) for profiles and prompts.
+Follow [the clone instructions](../README.md) for profiles and prompts.
 After installation, rendering the supplied example uses local assets.
 
 ## 5. Start and use the local AI services
@@ -519,9 +513,9 @@ The media test uses labelled synthetic audio with real FFmpeg; the accepted film
 & '.\.venv\Scripts\python.exe' '.\scripts\verify_compact_pauses.py' --resume
 ```
 
-That verifier is a maintenance workflow and may create test fixtures. See [compact-pause evidence](instructions/evidence/compact-pauses-v6/README.md) and [cleanup evidence](instructions/evidence/cleanup-v6/README.md) before removing generated files. Older verification scripts describe historical outputs that were deliberately deleted.
+That verifier is a maintenance workflow and may create test fixtures. See `HistoryForge/instructions/evidence/compact-pauses-v6/README.md` (local audit files) and `HistoryForge/instructions/evidence/cleanup-v6/README.md` (local audit files) before removing generated files. Older verification scripts describe historical outputs that were deliberately deleted.
 
-Preserve the complete V6 run/player, required assets/models/tools, offline dependencies, source research, and audit evidence. For implementation status, use the [roadmap](instructions/ROADMAP.md); for remaining topic-to-video work, use the [automation plan](instructions/AUTOMATION_PLAN.md).
+Preserve the complete V6 run/player, required assets/models/tools, offline dependencies, source research, and audit evidence. For implementation status, use the [roadmap](../../HistoryForge/instructions/ROADMAP.md); for remaining topic-to-video work, use the [automation plan](../../HistoryForge/instructions/AUTOMATION_PLAN.md).
 
 ### Verification of this guide
 
@@ -536,4 +530,4 @@ The model and isolated Python are reused from `G:\News - Channel`; their exact p
 
 ## Shared installations after the 2026-10-25 cleanup
 
-Both projects now use the managed CPython 3.12.13 under `AI-Software-Company/.tools/python` and the FFmpeg 9.0.1 binaries already installed in `HistoryForge/.tools/ffmpeg`. News Studio launches through `.venv-chatterbox`; the same `.venv-chatterbox` environment and Chatterbox Hindi model now supply narration to HistoryForge. Parler is retired. Keep these locations in place. See the [workspace guide](../README.md) and [cleanup report](../CLEANUP_REPORT.md).
+Both projects now use the managed CPython 3.12.13 under `AI-Software-Company/.tools/python` and the FFmpeg 9.0.1 binaries already installed in `HistoryForge/.tools/ffmpeg`. News Studio launches through `.venv-chatterbox`; the same `.venv-chatterbox` environment and Chatterbox Hindi model now supply narration to HistoryForge. Parler is retired. Keep these locations in place. See the [workspace guide](../../README.md) and [cleanup report](../Engineering/CLEANUP_REPORT.md).

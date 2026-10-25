@@ -1,6 +1,6 @@
 # HistoryForge V1 completion roadmap
 
-Current runtime update (2026-10-25): the user selected the tested News Chatterbox voice for both projects. Parler is retired; earlier instructions to retain both engines below are historical. Shared setup and paths are documented in ../../INSTRUCTIONS.md.
+Current runtime update (2026-10-25): the user selected the tested News Chatterbox voice for both projects. Parler is retired; earlier instructions to retain both engines below are historical. Shared setup and paths are documented in ../../Docs/README.md.
 
 ## Portable restore kit - 2026-10-25
 
@@ -30,7 +30,7 @@ Post-cleanup verification: 118 tests and 16 subtests passed, four optional encod
 cases skipped; a real motion-comic encoder/caption/QA/resume case passed separately.
 Doctor and real approved Aman speech on the shared base passed. All 910 protected
 content files across the two projects matched their pre-cleanup hashes.
-See [the workspace cleanup report](../../CLEANUP_REPORT.md) for removals, shared
+See [the workspace cleanup report](../../Docs/Engineering/CLEANUP_REPORT.md) for removals, shared
 paths and the remaining functional scope. Earlier feature milestones below remain
 historical; this cleanup does not implement topic-to-video automation.
 
@@ -45,7 +45,7 @@ Post-cleanup verification: 118 tests and 16 subtests passed, four optional encod
 cases skipped; a real motion-comic encoder/caption/QA/resume case passed separately.
 Doctor and real approved Aman speech on the shared base passed. All 910 protected
 content files across the two projects matched their pre-cleanup hashes.
-See [the workspace cleanup report](../../CLEANUP_REPORT.md) for removals, shared
+See [the workspace cleanup report](../../Docs/Engineering/CLEANUP_REPORT.md) for removals, shared
 paths and the remaining functional scope. Earlier feature milestones below remain
 historical; this cleanup does not implement topic-to-video automation.
 
@@ -221,7 +221,7 @@ All nine production QA checks and all recorded artifact hashes passed.
 Inspected one encoded frame from each of the four scenes and the credits:
 headings, source text and captions fit without overlap in those frames.
 Listening, pacing and editorial acceptance await the user's review.
-See [the review handoff](evidence/review-test-20260919_195844/README.md).
+See `HistoryForge/instructions/evidence/review-test-20260919_195844/README.md` (local audit files).
 
 ## User-requested illustrated Hinglish revision — A-005
 
@@ -240,7 +240,7 @@ The revised film is `Output/run_deccan_hinglish_animated_v2/documentary.mp4`,
 and 16 subtests, both actual encoder integrations, 11 media checks, isolated
 build, clean installation and unchanged original research. Encoded frames and
 motion were inspected. Listening and subjective editorial acceptance remain
-with the user. See [revision evidence](evidence/illustrated-hinglish-v2/README.md).
+with the user. See `HistoryForge/instructions/evidence/illustrated-hinglish-v2/README.md` (local audit files).
 
 ## Modern Hindi and voice clarity review — A-006
 
@@ -255,4 +255,4 @@ revision passes 62 tests, 16 subtests, 11 media checks and clean installation.
 A compilation/digest bug discovered by the first render was fixed and tested;
 the failure evidence is retained. Output frames and hashes were inspected.
 Subjective clarity and voice choice await user listening review; automatic signal
-checks do not certify pronunciation. See [review handoff](evidence/modern-hindi-v3/README.md).
+checks do not certify pronunciation. See `HistoryForge/instructions/evidence/modern-hindi-v3/README.md` (local audit files).

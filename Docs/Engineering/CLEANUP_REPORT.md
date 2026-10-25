@@ -1,5 +1,9 @@
 # Cleanup and shared installations — 25 October 2026
 
+[All instructions](../README.md)
+
+Engineering/history reference. Use the [numbered user guides](../README.md) for current operation.
+
 ## Shared News voice consolidation - 2026-10-25
 
 The user selected News Channel's tested Chatterbox Hindi Aman voice for both
@@ -70,7 +74,7 @@ space. Temporary files created by the verification checks are counted separately
 | One duplicate ComfyUI smoke-test image | Its SHA-256 matched the retained verification image. |
 
 Exact paths, sizes and deletion results are in
-[removal-results.json](.maintenance/cleanup-20261025/removal-results.json).
+`.maintenance/cleanup-20261025/removal-results.json` (local audit files).
 
 ## What both projects now share
 
@@ -104,7 +108,7 @@ Original research, source documents, approved voice references, saved News data,
 completed videos, the notebook, historical handoffs and relevant audit evidence
 remain. **910 existing content files were checked against their pre-cleanup
 SHA-256 hashes and were unchanged.**
-The manifest is [protected-files.json](.maintenance/cleanup-20261025/protected-files.json).
+The manifest is `.maintenance/cleanup-20261025/protected-files.json` (local audit files).
 Original versions of changed News files are retained in the audit folder's `before` directory.
 
 ## Verification
@@ -124,7 +128,7 @@ Original versions of changed News files are retained in the audit folder's `befo
 | Optional local image stack | Start/status passed: Ollama Qwen3:8b, ComfyUI 0.36.0, SD1.5 checkpoint and CUDA device available. No new image was generated. |
 
 Combined results are recorded in
-[functional-checks.json](.maintenance/cleanup-20261025/functional-checks.json).
+`.maintenance/cleanup-20261025/functional-checks.json` (local audit files).
 Temporary test environments, synthetic encoding inputs/outputs and the two short
 speech samples were removed after verification; their measurements remain.
 
@@ -140,7 +144,7 @@ a planning feature, as documented in its ReadMe.
 
 ## Your testing steps
 
-1. **HistoryForge:** open [its usage guide](HistoryForge/USAGE.md). Run the doctor
+1. **HistoryForge:** open [its usage guide](../Reference/HISTORYFORGE.md). Run the doctor
    below, then follow the guide to render into a new output folder.
 2. **News:** double-click `G:\News - Channel\Open News Studio.vbs`. Open the
    existing videos first, then create a new bulletin through the normal workflow.
@@ -157,4 +161,4 @@ For the optional local image-generation services, the exact command is:
 ```
 
 Use `scripts\local_runtime.py`, with the directory separator and the underscore
-inside the filename. See [the workspace guide](README.md) for the News terminal commands.
+inside the filename. See [the workspace guide](../../README.md) for the News terminal commands.

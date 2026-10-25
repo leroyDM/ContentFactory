@@ -1,4 +1,10 @@
-# Restore on a new Windows PC
+# Installation reference
+
+[All instructions](../README.md)
+
+Run terminal commands from the **ContentFactory project folder containing `Setup.cmd`**, one level above `Docs`. Do not run them from the Docs folder.
+
+For the normal first-time process, follow [Setup](../01-SETUP.md). This page covers shared locations, hardware profiles and extra installer options.
 
 ## One shared voice installation
 
@@ -31,56 +37,6 @@ preserved. For new HistoryForge narration, use a **new output name**: old Parler
 runs retain their original voice identity and cannot be resumed with Chatterbox.
 Small reference/installer files bundled in each repository let either clone
 restore independently; multi-gigabyte models and installed packages are kept once.
-
-**After cloning:** follow [INSTRUCTIONS.md](INSTRUCTIONS.md) for setup, content creation, updates and the other-PC test checklist.
-
-This repository contains the applications, their required small voice/art assets,
-configuration templates and setup instructions. Python, virtual environments,
-FFmpeg, Ollama, ComfyUI and model weights are downloaded separately.
-
-## Start from scratch
-
-1. Install Git for Windows, then clone this repository. You can choose any folder
-   name or drive. The News repository can be cloned independently.
-2. Open the cloned folder and double-click **Setup.cmd**.
-3. Read the detected Windows, RAM and GPU details.
-4. Choose **hardware rules** (default: no AI tokens) or the optional **local AI
-   advisor**. The advisor requires an already installed local model; setup falls
-   back to rules if none is available. It never calls a paid/cloud model.
-5. Choose **Main drive** or **Current drive** for missing dependencies. Main means
-   the drive where Windows is installed; Current means the clone's drive. Both
-   repositories choose the same shared runtime folder on the same drive.
-6. On supported high-memory PCs, choose the current models or the larger supported
-   visual model when prompted. Review the choices, then confirm installation.
-7. Let setup finish. Rerun the same command after interruption: verified complete
-   downloads and matching package versions are reused.
-
-Existing compatible installations are reused where they are. The drive choice
-applies to **missing** dependencies; it does not move existing installations.
-Run both repositories' setup scripts using the same choice to share Python,
-FFmpeg and Ollama. Separate approved voice package environments are intentional.
-
-```powershell
-git clone https://github.com/leroyDM/ContentFactory.git
-Set-Location ContentFactory
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Check-System.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Setup.ps1
-```
-
-The execution-policy option applies to that command only. Setup does not change
-Windows' permanent execution policy or install a display driver.
-
-## Start after setup
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-HistoryForge.ps1 doctor --root .
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Start-LocalAI.ps1
-```
-
-Then use [HistoryForge's guide](HistoryForge/USAGE.md). The launcher accepts the
-same arguments as `python -m historyforge` and runs in the HistoryForge folder.
-HistoryForge still needs reviewed research and artwork; installing models does
-not implement a complete topic-to-video coordinator.
 
 ## Hardware and model choices
 
@@ -160,4 +116,4 @@ leaves the original repositories intact, rejects likely credentials and large
 unexpected binaries, and writes `SOURCE_MANIFEST.json`. Future clones from
 GitHub are normal single repositories and can use ordinary Git commits/pushes.
 
-See [DEPENDENCIES.md](DEPENDENCIES.md) for exact version-file locations and sources.
+See [dependency list](DEPENDENCIES.md) for exact version-file locations and sources.

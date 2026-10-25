@@ -1,7 +1,11 @@
 # Dependency inventory
 
+[All instructions](../README.md)
+
+Run terminal commands from the **ContentFactory project folder containing `Setup.cmd`**, one level above `Docs`. Do not run them from the Docs folder.
+
 Run `Check-System.ps1` for hardware detection, `Setup.ps1 -Check` for a local
-inventory, or `Setup.cmd` to install missing components. See [RESTORE.md](RESTORE.md).
+inventory, or `Setup.cmd` to install missing components. See [installation reference](INSTALLATION.md).
 
 | Component | Pin / source of truth | Installed separately from Git |
 | --- | --- | --- |
